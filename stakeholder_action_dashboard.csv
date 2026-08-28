@@ -1,0 +1,1153 @@
+dark_store,sku,stockout_probability,risk_level,decision_status,inventory_on_hand,inbound_units,baseline_forecast,lead_time_days,supplier_reliability,recommended_replenishment,potential_revenue_exposure,potential_margin_exposure,risk_adjusted_margin_exposure,recommended_action,supplier_escalation,promotion_policy
+Wadala,ICE_CREAM,0.9989609638705692,High,ACT NOW,0,9,36.51,2,0.753,73,3360,940.8000000000001,939.8224748094316,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Wadala,ICE_CREAM,0.99808895078489,High,ACT NOW,0,4,26.87,2,0.802,56,2760,772.8000000000001,771.3231411665631,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,MILK_1L,0.9999978204588313,High,ACT NOW,0,19,77.02,1,0.964,76,4012,641.92,641.918600908933,Urgent replenishment,No supplier escalation,Pause or review promotion until inventory is secured
+Dadar,MILK_1L,0.9999559303698806,High,ACT NOW,12,27,93.56,1,0.765,75,3740,598.4,598.3736287333365,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Dadar,EGGS_12,0.9987122312760878,High,ACT NOW,7,1,41.52,2,0.884,84,3230,581.4,580.6512912639174,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,DETERGENT_1KG,0.9929033060161552,High,ACT NOW,1,2,15.06,4,0.923,62,2340,561.6,557.6144966586728,Urgent replenishment,Confirm capacity and delivery date,Pause or review promotion until inventory is secured
+Wadala,MILK_1L,0.9999998626540321,High,ACT NOW,0,2,52.4,1,0.837,65,3468,554.88,554.8799237894693,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,MILK_1L,0.9999997579916244,High,ACT NOW,2,1,52.11,1,0.86,64,3400,544.0,543.9998683474437,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,ICE_CREAM,0.9952661813817907,High,ACT NOW,4,0,18.86,2,0.78,39,1800,504.00000000000006,501.61415541642253,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,DETERGENT_1KG,0.9935463469399582,High,ACT NOW,0,2,12.17,4,0.865,51,1980,475.2,472.13322406586815,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Sion,MILK_1L,0.9999995611737013,High,ACT NOW,11,0,53.51,1,0.795,58,2924,467.84000000000003,467.8397946995044,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,ICE_CREAM,0.9895725133759634,High,ACT NOW,4,4,21.16,2,0.958,41,1680,470.40000000000003,465.49491029205325,Urgent replenishment,No supplier escalation,No active promotion
+Wadala,MILK_1L,0.999992175324146,High,ACT NOW,18,8,67.48,1,0.811,59,2856,456.96000000000004,456.9564244361218,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,RICE_5KG,0.989363356583319,High,ACT NOW,1,0,9.61,5,0.753,51,3780,453.59999999999997,448.77521854619346,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,EGGS_12,0.9998219734797735,High,ACT NOW,0,7,32.25,2,0.948,67,2470,444.59999999999997,444.52084940910726,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,DETERGENT_1KG,0.9214723323227939,High,ACT NOW,4,1,15.54,4,0.914,61,1980,475.2,437.8836523197917,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,MILK_1L,0.9999888812669848,High,ACT NOW,10,7,55.98,1,0.907,53,2652,424.32,424.31528209920697,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,DETERGENT_1KG,0.9817705055023186,High,ACT NOW,4,2,15.08,4,0.851,59,1800,432.0,424.12485837700166,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Sion,ICE_CREAM,0.9633841188942404,High,ACT NOW,5,5,22.33,2,0.961,40,1560,436.80000000000007,420.80618313300425,Urgent replenishment,No supplier escalation,No active promotion
+Wadala,MILK_1L,0.9999712330502285,High,ACT NOW,3,17,57.0,1,0.901,51,2516,402.56,402.5484195767,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,ICE_CREAM,0.9851912732027548,High,ACT NOW,11,4,26.22,2,0.752,45,1440,403.20000000000005,397.2291213553508,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,RICE_5KG,0.9738532052456103,High,ACT NOW,1,1,9.46,5,0.924,49,3360,403.2,392.65761235503004,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,ICE_CREAM,0.9687890080566696,High,ACT NOW,9,4,24.48,2,0.867,42,1440,403.20000000000005,390.6157280484492,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,BANANA_1KG,0.9999539434530639,High,ACT NOW,0,4,31.76,1,0.756,37,1540,385.0,384.98226822942956,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,DETERGENT_1KG,0.9784887036409586,High,ACT NOW,1,2,11.83,4,0.885,48,1620,388.8,380.4364079756047,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,DETERGENT_1KG,0.9739119114534641,High,ACT NOW,3,1,12.41,4,0.751,49,1620,388.8,378.65695117310685,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,DETERGENT_1KG,0.9702451590404765,High,ACT NOW,2,1,11.42,4,0.967,46,1620,388.8,377.2313178349373,Urgent replenishment,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,0.9999702397693344,High,ACT NOW,1,3,30.66,1,0.98,37,1485,371.25,371.2389515143654,Urgent replenishment,No supplier escalation,No active promotion
+Sion,ICE_CREAM,0.916702034228926,High,ACT NOW,15,2,28.7,2,0.836,47,1440,403.20000000000005,369.61426020110304,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,ICE_CREAM,0.9875436384585689,High,ACT NOW,9,5,24.95,2,0.869,43,1320,369.6,364.99612877428706,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,EGGS_12,0.9965512855591842,High,ACT NOW,1,9,30.07,2,0.849,58,1995,359.09999999999997,357.86156664430297,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,DETERGENT_1KG,0.9717145571267438,High,ACT NOW,0,3,10.32,4,0.93,42,1440,345.59999999999997,335.82455094300263,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,RICE_5KG,0.9452792102562387,High,ACT NOW,2,2,10.46,5,0.773,52,2940,352.8,333.494505378401,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,ICE_CREAM,0.9908252241883256,High,ACT NOW,4,8,21.83,2,0.815,39,1200,336.00000000000006,332.9172753272775,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,MILK_1L,0.9999418885958918,High,ACT NOW,27,9,65.19,1,0.868,48,2040,326.40000000000003,326.3810324376991,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Matunga,EGGS_12,0.9971490531711851,High,ACT NOW,4,6,28.48,2,0.756,54,1805,324.9,323.973727375318,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,MILK_1L,0.9999751417018394,High,ACT NOW,0,14,42.26,1,0.843,41,1972,315.52,315.5121567097644,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,MILK_1L,0.9999307965070747,High,ACT NOW,20,3,51.74,1,0.821,43,1972,315.52,315.4981649139122,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,BREAD,0.9999820233307458,High,ACT NOW,10,0,46.76,1,0.789,49,1554,310.8,310.79441285119583,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,BREAD,0.9999639079401988,High,ACT NOW,8,14,58.96,1,0.889,52,1554,310.8,310.78878258781384,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Dadar,EGGS_12,0.9974270632650357,High,ACT NOW,0,8,25.59,2,0.886,51,1710,307.8,307.008050072978,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,MILK_1L,0.9997190260378743,High,ACT NOW,15,19,61.44,1,0.876,44,1904,304.64,304.554404092178,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,DETERGENT_1KG,0.8800173539816776,High,ACT NOW,6,1,14.26,4,0.848,54,1440,345.59999999999997,304.13399753606774,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,ICE_CREAM,0.9846213188217214,High,ACT NOW,7,4,19.34,2,0.861,34,1080,302.40000000000003,297.7494868116886,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,RICE_5KG,0.981411790870966,High,ACT NOW,2,0,7.27,5,0.862,38,2520,302.4,296.77892555938007,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,DETERGENT_1KG,0.9800711799593873,High,ACT NOW,6,0,12.08,4,0.768,47,1260,302.4,296.3735248197187,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,RICE_5KG,0.972927070320254,High,ACT NOW,0,2,7.17,5,0.962,37,2520,302.4,294.2131460648448,Urgent replenishment,No supplier escalation,No active promotion
+Wadala,ICE_CREAM,0.9723703335997247,High,ACT NOW,6,4,18.73,2,0.919,33,1080,302.40000000000003,294.0447888805568,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,MILK_1L,0.9991806779816329,High,ACT NOW,11,21,58.74,1,0.797,41,1836,293.76,293.5193159638845,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,MILK_1L,0.998859918695633,High,ACT NOW,28,2,56.3,1,0.857,40,1836,293.76,293.4250897160291,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,ICE_CREAM,0.8600096657263773,High,ACT NOW,18,4,31.81,2,0.848,49,1200,336.00000000000006,288.9632476840628,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,BANANA_1KG,0.999677804554277,High,ACT NOW,5,2,27.65,1,0.891,29,1155,288.75,288.65696606504747,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,RICE_5KG,0.9237143235255477,High,ACT NOW,0,2,7.17,5,0.82,36,2520,302.4,279.33121143412563,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,CHIPS_100G,0.9999643830175221,High,ACT NOW,3,0,33.76,2,0.964,74,930,279.0,278.99006286188865,Urgent replenishment,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,0.9998665322829188,High,ACT NOW,14,0,44.51,2,0.912,87,930,279.0,278.9627625069343,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,ICE_CREAM,0.8231421998818569,High,ACT NOW,25,0,34.57,2,0.946,53,1200,336.00000000000006,276.57577916030397,Urgent replenishment,Confirm capacity and delivery date,Pause or review promotion until inventory is secured
+Wadala,BANANA_1KG,0.9955435922198244,High,ACT NOW,20,5,44.73,1,0.869,31,1100,275.0,273.7744878604517,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,MILK_1L,0.9994491340130709,High,ACT NOW,22,8,54.25,1,0.787,39,1700,272.0,271.85016445155526,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,RICE_5KG,0.871321920308102,High,ACT NOW,5,0,10.14,5,0.987,49,2520,302.4,263.48774870117,Urgent replenishment,No supplier escalation,No active promotion
+Sion,MILK_1L,0.9999055790213083,High,ACT NOW,15,7,45.43,1,0.973,37,1632,261.12,261.095344794044,Urgent replenishment,No supplier escalation,No active promotion
+Dadar,MILK_1L,0.9984998457366356,High,ACT NOW,24,16,63.99,1,0.813,40,1632,261.12,260.7282797187503,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,CHIPS_100G,0.9979308752140862,High,ACT NOW,1,13,42.25,2,0.955,80,870,261.0,260.4599584308765,Urgent replenishment,No supplier escalation,No active promotion
+Wadala,BANANA_1KG,0.9962842476839903,High,ACT NOW,18,0,36.81,1,0.79,28,1045,261.25,260.27925970744246,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,BREAD,0.999068163600261,High,ACT NOW,13,4,47.22,1,0.8,41,1302,260.40000000000003,260.15734980150796,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,DETERGENT_1KG,0.9748624565141164,High,ACT NOW,2,1,8.03,4,0.815,33,1080,259.2,252.68434872845896,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,MILK_1L,0.9996330476552013,High,ACT NOW,19,11,52.81,1,0.825,37,1564,250.24,250.14817384523758,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,MILK_1L,0.9992095070483226,High,ACT NOW,28,4,54.7,1,0.964,37,1564,250.24,250.04218704377226,Urgent replenishment,No supplier escalation,No active promotion
+Sion,MILK_1L,0.9977429031687398,High,ACT NOW,22,10,54.1,1,0.964,36,1564,250.24,249.67518408894546,Urgent replenishment,No supplier escalation,No active promotion
+Sion,BANANA_1KG,0.9989414531554672,High,ACT NOW,10,1,28.2,1,0.85,26,990,247.5,247.23800965597815,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,RICE_5KG,0.9677599202228376,High,ACT NOW,0,0,4.87,5,0.789,27,2100,252.0,243.87549989615508,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,MILK_1L,0.9996845440253012,High,ACT NOW,20,3,45.0,1,0.767,34,1496,239.36,239.2844924578961,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,ICE_CREAM,0.8876191427184724,High,ACT NOW,10,3,20.53,2,0.984,34,960,268.8,238.5920255627254,Urgent replenishment,No supplier escalation,No active promotion
+Wadala,EGGS_12,0.9876785553377525,High,ACT NOW,9,5,27.56,2,0.967,49,1330,239.39999999999998,236.45024614785794,Urgent replenishment,No supplier escalation,No active promotion
+Sion,EGGS_12,0.9864220304787868,High,ACT NOW,9,9,31.24,2,0.956,53,1330,239.39999999999998,236.14943409662155,Urgent replenishment,No supplier escalation,No active promotion
+Dadar,EGGS_12,0.9805055318081618,High,ACT NOW,15,7,35.75,2,0.877,59,1330,239.39999999999998,234.73302431487392,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Matunga,RICE_5KG,0.9194098931496519,High,ACT NOW,3,3,10.73,5,0.786,51,2100,252.0,231.6912930737123,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Wadala,ICE_CREAM,0.9787168137981025,High,ACT NOW,3,6,15.13,2,0.761,27,840,235.20000000000002,230.19419460531373,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,MILK_1L,0.9956453810267594,High,ACT NOW,34,3,57.58,1,0.989,35,1428,228.48000000000002,227.485056656994,Urgent replenishment,No supplier escalation,No active promotion
+Dadar,DETERGENT_1KG,0.8600550618076599,High,ACT NOW,6,1,12.35,4,0.77,46,1080,259.2,222.92627202054544,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,EGGS_12,0.996871372925062,High,ACT NOW,13,4,29.08,2,0.929,51,1235,222.29999999999998,221.60450620124126,Urgent replenishment,Confirm capacity and delivery date,Pause or review promotion until inventory is secured
+Sion,RICE_5KG,0.868853568958495,High,ACT NOW,3,1,8.28,5,0.821,40,2100,252.0,218.95109937754074,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,BANANA_1KG,0.9945028226869314,High,ACT NOW,12,0,27.07,1,0.843,23,880,220.0,218.7906209911249,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,BREAD,0.9999645627809799,High,ACT NOW,3,6,34.98,1,0.904,37,1092,218.4,218.392260511366,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,BANANA_1KG,0.9918244776139093,High,ACT NOW,7,6,28.46,1,0.974,23,880,220.0,218.20138507506005,Urgent replenishment,No supplier escalation,No active promotion
+Sion,MILK_1L,0.9999708006899619,High,ACT NOW,19,0,38.98,1,0.947,33,1360,217.6,217.5936462301357,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Sion,RICE_5KG,0.8620322885973727,High,ACT NOW,6,1,11.28,5,0.983,53,2100,252.0,217.23213672653793,Urgent replenishment,No supplier escalation,No active promotion
+Sion,ICE_CREAM,0.9062385067741157,High,ACT NOW,6,4,16.06,2,0.91,27,840,235.20000000000002,213.147296793272,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,RICE_5KG,0.8392686873165734,High,ACT NOW,2,2,8.22,5,0.81,40,2100,252.0,211.4957092037765,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,DETERGENT_1KG,0.9766705639408791,High,ACT NOW,1,2,7.91,4,0.751,32,900,216.0,210.9608418112299,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,BREAD,0.9998480715868617,High,ACT NOW,6,7,37.6,1,0.905,36,1050,210.0,209.96809503324096,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,BREAD,0.9957908298291775,High,ACT NOW,21,7,52.89,1,0.799,37,1050,210.0,209.1160742641273,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,CHIPS_100G,0.9999419092942067,High,ACT NOW,0,2,24.16,2,0.955,55,690,207.0,206.98797522390078,Urgent replenishment,No supplier escalation,No active promotion
+Sion,MILK_1L,0.9995016334367121,High,ACT NOW,19,9,46.45,1,0.764,32,1292,206.72,206.6169776640371,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,BANANA_1KG,0.9964981205116084,High,ACT NOW,16,13,43.51,1,0.775,27,825,206.25,205.52773735551924,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Sion,BANANA_1KG,0.9937297296886446,High,ACT NOW,11,5,30.79,1,0.847,23,825,206.25,204.95675674828294,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,BANANA_1KG,0.9928281147425214,High,ACT NOW,27,0,41.97,1,0.88,26,825,206.25,204.77079866564503,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,EGGS_12,0.9714360905883668,High,ACT NOW,6,8,25.96,2,0.848,44,1140,205.2,199.33868578873285,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,BANANA_1KG,0.9655286459395304,High,ACT NOW,20,4,38.17,1,0.985,24,825,206.25,199.14028322502813,Urgent replenishment,No supplier escalation,No active promotion
+Dadar,DETERGENT_1KG,0.917107397240208,High,ACT NOW,5,0,9.85,4,0.877,38,900,216.0,198.09519780388493,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,EGGS_12,0.9643511015034693,High,ACT NOW,11,4,26.9,2,0.791,45,1140,205.2,197.88484602851187,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,EGGS_12,0.8847965013805084,High,ACT NOW,16,4,32.06,2,0.834,52,1235,222.29999999999998,196.690262256887,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,ICE_CREAM,0.9634337151085699,High,ACT NOW,11,5,21.28,2,0.924,34,720,201.60000000000002,194.2282369658877,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,RICE_5KG,0.9622921451561468,High,ACT NOW,2,2,7.52,5,0.769,37,1680,201.6,193.9980964634792,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,ICE_CREAM,0.9620636130868386,High,ACT NOW,13,2,20.79,2,0.76,33,720,201.60000000000002,193.9520243983067,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,RICE_5KG,0.9494895740847004,High,ACT NOW,0,3,6.75,5,0.77,34,1680,201.6,191.41709813547558,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,RICE_5KG,0.9484620895754718,High,ACT NOW,3,0,6.35,5,0.787,32,1680,201.6,191.20995725841513,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,DETERGENT_1KG,0.8813749518482293,High,ACT NOW,5,2,11.25,4,0.927,41,900,216.0,190.37698959921752,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Sion,DETERGENT_1KG,0.8767833158326477,High,ACT NOW,5,3,12.42,4,0.877,45,900,216.0,189.3851962198519,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,DETERGENT_1KG,0.8758894476037162,High,ACT NOW,3,4,11.23,4,0.926,41,900,216.0,189.1921206824027,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Sion,ICE_CREAM,0.9367716045573993,High,ACT NOW,4,5,14.04,2,0.835,24,720,201.60000000000002,188.85315547877173,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,CHIPS_100G,0.9983634861962113,High,ACT NOW,17,2,39.08,2,0.884,70,630,189.0,188.69069889108394,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,DETERGENT_1KG,0.8644614590193234,High,ACT NOW,7,4,15.24,4,0.794,54,900,216.0,186.72367514817384,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Wadala,EGGS_12,0.98750335473166,High,ACT NOW,11,10,31.97,2,0.969,52,1045,188.1,185.74938102502523,Urgent replenishment,No supplier escalation,No active promotion
+Wadala,EGGS_12,0.9873950605880953,High,ACT NOW,10,5,25.37,2,0.785,43,1045,188.1,185.72901089662074,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,EGGS_12,0.9830727517091243,High,ACT NOW,12,0,22.91,2,0.821,40,1045,188.1,184.91598459648628,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,ICE_CREAM,0.9160752516668561,High,ACT NOW,19,0,24.08,2,0.884,37,720,201.60000000000002,184.6807707360382,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,MILK_1L,0.9963798540522378,High,ACT NOW,29,6,51.97,1,0.75,30,1156,184.96,184.29041780550193,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,EGGS_12,0.9744705922048693,High,ACT NOW,13,0,23.42,2,0.954,40,1045,188.1,183.2979183937359,Urgent replenishment,No supplier escalation,No active promotion
+Dadar,EGGS_12,0.9654852566441534,High,ACT NOW,13,3,26.95,2,0.989,45,1045,188.1,181.60777677476526,Urgent replenishment,No supplier escalation,No active promotion
+Dadar,CHIPS_100G,0.9959365719436737,High,ACT NOW,12,16,47.08,2,0.881,79,600,180.0,179.26858294986127,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Wadala,RICE_5KG,0.887244496918113,High,ACT NOW,4,2,9.93,5,0.887,47,1680,201.6,178.8684905786916,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,BANANA_1KG,0.9956675939860247,High,ACT NOW,15,6,33.02,1,0.913,23,715,178.75,177.9755824250019,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,RICE_5KG,0.8803456436409909,High,ACT NOW,9,1,13.62,5,0.907,63,1680,201.6,177.47768175802375,Urgent replenishment,Confirm capacity and delivery date,Pause or review promotion until inventory is secured
+Dadar,BANANA_1KG,0.9869244800469772,High,ACT NOW,20,1,33.71,1,0.807,22,715,178.75,176.41275080839716,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,BREAD,0.9995726549282357,High,ACT NOW,2,10,32.44,1,0.773,30,882,176.4,176.32461632934078,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,BREAD,0.9991717792517167,High,ACT NOW,17,3,40.22,1,0.903,32,882,176.4,176.25390186000283,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Sion,MILK_1L,0.8993344957253532,High,ACT NOW,67,0,84.02,1,0.85,37,1224,195.84,176.12566764285316,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Dadar,MILK_1L,0.9468094440707681,High,ACT NOW,42,3,61.85,1,0.903,31,1156,184.96,175.12187477532927,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,MILK_1L,0.9885222456624453,High,ACT NOW,31,9,55.71,1,0.901,30,1088,174.08,172.08195252491848,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,BANANA_1KG,0.9548632266749079,High,ACT NOW,25,0,37.16,1,0.809,22,715,178.75,170.6818017681398,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,BREAD,0.9967507950712718,High,ACT NOW,18,0,37.67,1,0.875,29,840,168.0,167.45413357197367,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,EGGS_12,0.9637149329480647,High,ACT NOW,11,3,24.0,2,0.903,40,950,171.0,164.79525353411904,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Sion,BANANA_1KG,0.9984728125168296,High,ACT NOW,17,6,34.82,1,0.849,23,660,165.0,164.7480140652769,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Sion,CHIPS_100G,0.9991570502714342,High,ACT NOW,1,13,31.63,2,0.851,59,540,162.0,161.86344214397235,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,EGGS_12,0.9344677528263773,High,ACT NOW,16,1,26.99,2,0.82,43,950,171.0,159.7939857333105,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,DETERGENT_1KG,0.7308842923667125,High,ACT NOW,7,3,14.06,4,0.902,50,900,216.0,157.8710071512099,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Sion,EGGS_12,0.9980356453350452,High,ACT NOW,12,1,21.86,2,0.838,39,855,153.9,153.59768581706345,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,CHIPS_100G,0.9956913293123987,High,ACT NOW,9,6,31.99,2,0.954,57,510,153.0,152.340773384797,Urgent replenishment,No supplier escalation,No active promotion
+Matunga,BREAD,0.9996973960190508,High,ACT NOW,5,6,28.1,1,0.868,27,756,151.20000000000002,151.1542462780805,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,BREAD,0.9963175068519573,High,ACT NOW,18,18,53.37,1,0.773,32,756,151.20000000000002,150.64320703601595,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Dadar,EGGS_12,0.9760979376520187,High,ACT NOW,27,0,35.21,2,0.793,54,855,153.9,150.22147260464567,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Matunga,BANANA_1KG,0.9874970196556409,High,ACT NOW,15,0,25.64,1,0.789,18,605,151.25,149.35892422291568,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,RICE_5KG,0.7374824447620028,High,ACT NOW,5,1,9.3,5,0.751,43,1680,201.6,148.67646086401976,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,ICE_CREAM,0.8839566358157666,High,ACT NOW,5,5,14.92,2,0.894,24,600,168.00000000000003,148.5047148170488,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,BANANA_1KG,0.9553127119897453,High,ACT NOW,24,2,36.54,1,0.9,20,605,151.25,144.491047688449,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Sion,DETERGENT_1KG,0.836070640083081,High,ACT NOW,6,2,11.47,4,0.9,41,720,172.79999999999998,144.47300660635636,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Sion,RICE_5KG,0.9501830919414881,High,ACT NOW,1,0,3.27,5,0.985,18,1260,151.2,143.667683501553,Urgent replenishment,No supplier escalation,No active promotion
+Wadala,BREAD,0.98887425735286,High,ACT NOW,8,21,45.17,1,0.812,28,714,142.8,141.21124394998841,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,EGGS_12,0.9012778838553243,High,ACT NOW,9,8,25.21,2,0.958,40,855,153.9,138.7066663253344,Urgent replenishment,No supplier escalation,No active promotion
+Matunga,BANANA_1KG,0.9767261888318745,High,ACT NOW,16,1,26.45,1,0.901,17,550,137.5,134.29985096438273,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,BREAD,0.9939812960358555,High,ACT NOW,19,8,42.82,1,0.9,27,672,134.4,133.591086187219,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,DETERGENT_1KG,0.7718518397750228,High,ACT NOW,5,4,12.08,4,0.966,43,720,172.79999999999998,133.37599791312394,Urgent replenishment,No supplier escalation,No active promotion
+Dadar,DETERGENT_1KG,0.7631273441612877,High,ACT NOW,6,2,11.52,4,0.956,42,720,172.79999999999998,131.8684050710705,Urgent replenishment,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,0.8659716056901475,High,ACT NOW,28,1,39.6,1,0.764,20,605,151.25,130.9782053606348,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,MILK_1L,0.9942750448842795,High,ACT NOW,20,12,43.18,1,0.984,24,816,130.56,129.81254986009154,Urgent replenishment,No supplier escalation,No active promotion
+Matunga,MILK_1L,0.9929450104128679,High,ACT NOW,29,4,44.99,1,0.927,24,816,130.56,129.63890055950404,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,BREAD,0.960857638090365,High,ACT NOW,24,9,48.27,1,0.897,27,672,134.4,129.13926655934506,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,BANANA_1KG,0.9257067912195296,High,ACT NOW,18,8,35.47,1,0.974,19,550,137.5,127.28468379268531,Urgent replenishment,No supplier escalation,No active promotion
+Dadar,DETERGENT_1KG,0.736181904263904,High,ACT NOW,7,2,12.37,4,0.803,44,720,172.79999999999998,127.21223305680259,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,BREAD,0.9994796759342657,High,ACT NOW,30,0,44.09,1,0.898,29,630,126.0,125.93443916771747,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Sion,EGGS_12,0.8119886066000499,High,ACT NOW,26,9,43.8,2,0.816,63,855,153.9,124.96504655574769,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Sion,MILK_1L,0.923501996876444,High,ACT NOW,29,15,55.77,1,0.922,25,816,130.56,120.57242071218853,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,BANANA_1KG,0.972211898716945,High,ACT NOW,21,2,31.2,1,0.967,18,495,123.75,120.31122246622195,Urgent replenishment,No supplier escalation,No active promotion
+Matunga,BANANA_1KG,0.971509363134415,High,ACT NOW,17,1,26.37,1,0.824,16,495,123.75,120.22428368788387,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,MILK_1L,0.9988504364572692,High,ACT NOW,31,4,45.82,1,0.808,25,748,119.68,119.542420235206,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,BANANA_1KG,0.964912352801786,High,ACT NOW,12,10,30.96,1,0.767,17,495,123.75,119.40790365922102,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,DETERGENT_1KG,0.9140776918848696,High,ACT NOW,4,4,10.69,4,0.858,39,540,129.6,118.4644688682791,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,DETERGENT_1KG,0.9080278310772961,High,ACT NOW,4,6,13.0,4,0.791,46,540,129.6,117.68040690761757,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Matunga,DETERGENT_1KG,0.9002863824040951,High,ACT NOW,5,1,8.04,4,0.759,30,540,129.6,116.67711515957072,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,BREAD,0.6596520435672737,Medium,REVIEW,43,5,68.07,1,0.844,34,882,176.4,116.36262048526709,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,BANANA_1KG,0.939614498528366,High,ACT NOW,24,0,32.48,1,0.89,17,495,123.75,116.2772941928853,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,BREAD,0.9820486504242029,High,ACT NOW,15,12,40.82,1,0.978,24,588,117.60000000000001,115.48892128988626,Urgent replenishment,No supplier escalation,No active promotion
+Matunga,ICE_CREAM,0.8587505769073549,High,ACT NOW,14,0,17.7,2,0.944,27,480,134.4,115.41607753634851,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,ICE_CREAM,0.8571338862797642,High,ACT NOW,16,2,21.18,2,0.873,31,480,134.4,115.1987943160003,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Matunga,EGGS_12,0.8409456418072161,High,ACT NOW,14,5,26.49,2,0.781,40,760,136.79999999999998,115.04136379922714,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,CHIPS_100G,0.9816734012611361,High,ACT NOW,17,3,32.34,2,0.806,53,390,117.0,114.85578794755293,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,ICE_CREAM,0.6783019095646915,Medium,REVIEW,13,1,18.12,2,0.768,27,600,168.00000000000003,113.9547208068682,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,BANANA_1KG,0.9159743629800041,High,ACT NOW,15,6,29.3,1,0.928,16,495,123.75,113.35182741877551,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,CHIPS_100G,0.9659659508793751,High,ACT NOW,31,1,44.28,2,0.856,68,390,117.0,113.01801625288688,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,ICE_CREAM,0.831306247591507,High,ACT NOW,20,3,26.01,2,0.842,37,480,134.4,111.72755967629854,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,EGGS_12,0.9158212216246033,High,ACT NOW,17,0,23.65,2,0.878,37,665,119.69999999999999,109.62380022846502,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,DETERGENT_1KG,0.8385735147090755,High,ACT NOW,6,1,9.84,4,0.949,36,540,129.6,108.67912750629618,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Sion,MILK_1L,0.9861632745721753,High,ACT NOW,24,15,48.02,1,0.947,23,680,108.8,107.29456427345268,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,BANANA_1KG,0.9749270211059404,High,ACT NOW,32,0,39.42,1,0.782,19,440,110.0,107.24197232165345,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,RICE_5KG,0.6945588547068423,Medium,REVIEW,5,3,11.0,5,0.935,50,1260,151.2,105.01729883167455,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,CHIPS_100G,0.9493843313383034,High,ACT NOW,16,11,38.93,2,0.915,60,360,108.0,102.53350778453677,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,RICE_5KG,0.6501435901458177,Medium,REVIEW,7,3,12.06,5,0.937,54,1260,151.2,98.30171083004763,Plan replenishment,Confirm capacity and delivery date,Increase stock monitoring during promotion
+Wadala,DETERGENT_1KG,0.7469659486338968,High,ACT NOW,7,2,11.9,4,0.953,42,540,129.6,96.80678694295301,Urgent replenishment,No supplier escalation,No active promotion
+Sion,CHIPS_100G,0.9739793524919432,High,ACT NOW,22,3,35.61,2,0.94,56,330,99.0,96.42395589670238,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,CHIPS_100G,0.9734894910823659,High,ACT NOW,16,5,31.37,2,0.869,50,330,99.0,96.37545961715422,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,EGGS_12,0.9331219389105972,High,ACT NOW,17,3,25.07,2,0.917,38,570,102.6,95.73831093222728,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,EGGS_12,0.9156838491421722,High,ACT NOW,8,12,25.53,2,0.938,39,570,102.6,93.94916292198685,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,BANANA_1KG,0.9476700858875401,High,ACT NOW,12,8,26.66,1,0.795,14,385,96.25,91.21324576667574,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,BREAD,0.9810189642543434,High,ACT NOW,30,0,40.24,1,0.882,22,462,92.4,90.64615229710134,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,ICE_CREAM,0.6703356939031692,Medium,REVIEW,15,3,21.67,2,0.968,31,480,134.4,90.09311726058594,Plan replenishment,No supplier escalation,No active promotion
+Sion,CHIPS_100G,0.9915398121383249,High,ACT NOW,16,6,31.65,2,0.806,51,300,90.0,89.23858309244923,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,EGGS_12,0.7443739773782082,High,ACT NOW,24,1,31.99,2,0.885,46,665,119.69999999999999,89.10156509217151,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,BREAD,0.9496243564162595,High,ACT NOW,20,7,37.97,1,0.933,20,462,92.4,87.74529053286238,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,DETERGENT_1KG,0.6752415375311779,Medium,REVIEW,8,1,11.01,4,0.988,39,540,129.6,87.51130326404065,Plan replenishment,No supplier escalation,No active promotion
+Wadala,MILK_1L,0.9991340285950069,High,ACT NOW,34,17,58.4,1,0.927,27,544,87.04,86.9646258489094,Urgent replenishment,Confirm capacity and delivery date,Pause or review promotion until inventory is secured
+Wadala,BREAD,0.7833075690116671,High,ACT NOW,29,10,51.92,1,0.962,24,546,109.2,85.53718653607405,Urgent replenishment,No supplier escalation,No active promotion
+Dadar,BREAD,0.9865211554195313,High,ACT NOW,13,16,38.13,1,0.799,21,420,84.0,82.86777705524064,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,DETERGENT_1KG,0.6331073919230871,Medium,REVIEW,9,1,12.2,4,0.873,42,540,129.6,82.05071799323208,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,RICE_5KG,0.7935240702763126,High,ACT NOW,2,3,6.7,5,0.814,31,840,100.8,79.98722628385231,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,RICE_5KG,0.7842581240880756,High,ACT NOW,4,4,9.75,5,0.848,44,840,100.8,79.05321890807802,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,DETERGENT_1KG,0.9005499982686767,High,ACT NOW,10,0,11.94,4,0.916,42,360,86.39999999999999,77.80751985041366,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Sion,CHIPS_100G,0.8621155231118858,High,ACT NOW,25,6,40.2,2,0.859,59,300,90.0,77.59039708006972,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,RICE_5KG,0.7638094210526128,High,ACT NOW,5,2,8.03,5,0.832,37,840,100.8,76.99198964210338,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,BANANA_1KG,0.9331726318043146,High,ACT NOW,22,4,31.22,1,0.964,15,330,82.5,76.98674212385596,Urgent replenishment,No supplier escalation,No active promotion
+Dadar,CHIPS_100G,0.8519879205496884,High,ACT NOW,22,8,39.58,2,0.852,59,300,90.0,76.67891284947196,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,RICE_5KG,0.7516531730181958,High,ACT NOW,2,5,8.28,5,0.764,38,840,100.8,75.76663984023413,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,BREAD,0.9995322188593935,High,ACT NOW,24,0,32.54,1,0.794,21,378,75.60000000000001,75.56463574577016,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,BREAD,0.9972006992278702,High,ACT NOW,15,17,40.1,1,0.93,22,378,75.60000000000001,75.388372861627,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,MILK_1L,0.9832334410057783,High,ACT NOW,38,6,50.86,1,0.779,21,476,76.16,74.88305886700007,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,ICE_CREAM,0.7387322592609165,High,ACT NOW,21,0,23.6,2,0.793,33,360,100.80000000000001,74.46421173350039,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,ICE_CREAM,0.5519518683830678,Medium,REVIEW,15,4,22.45,2,0.916,31,480,134.4,74.18233111068432,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,MILK_1L,0.9724029884472523,High,ACT NOW,22,16,44.76,1,0.824,19,476,76.16,74.05821160014273,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,EGGS_12,0.8657233592611413,High,ACT NOW,18,3,25.2,2,0.816,37,475,85.5,74.01934721682758,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,MILK_1L,0.9647412394480279,High,ACT NOW,44,16,66.37,1,0.916,25,476,76.16,73.47469279636181,Urgent replenishment,Confirm capacity and delivery date,Pause or review promotion until inventory is secured
+Matunga,RICE_5KG,0.7288254365926499,High,ACT NOW,3,2,6.91,5,0.92,32,840,100.8,73.4656040085391,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,CHIPS_100G,0.898976211208219,High,ACT NOW,27,6,41.6,2,0.905,61,270,81.0,72.81707310786574,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Sion,RICE_5KG,0.6915686588713191,Medium,REVIEW,3,3,7.96,5,0.97,36,840,100.8,69.71012081422897,Plan replenishment,No supplier escalation,No active promotion
+Matunga,MILK_1L,0.8892568650331468,High,ACT NOW,43,7,56.55,1,0.864,21,476,76.16,67.72580284092446,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,DETERGENT_1KG,0.7644160485486483,High,ACT NOW,10,3,14.49,4,0.811,49,360,86.39999999999999,66.04554659460321,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,DETERGENT_1KG,0.755028254029197,High,ACT NOW,18,0,19.09,4,0.919,64,360,86.39999999999999,65.23444114812261,Urgent replenishment,Confirm capacity and delivery date,Pause or review promotion until inventory is secured
+Dadar,BANANA_1KG,0.9404087264747367,High,ACT NOW,15,11,30.09,1,0.847,14,275,68.75,64.65309994513815,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,DETERGENT_1KG,0.7482186251081283,High,ACT NOW,13,0,14.3,4,0.887,49,360,86.39999999999999,64.64608920934228,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,DETERGENT_1KG,0.7457605873884124,High,ACT NOW,12,2,15.72,4,0.95,53,360,86.39999999999999,64.43371475035883,Urgent replenishment,No supplier escalation,Pause or review promotion until inventory is secured
+Sion,EGGS_12,0.9403310785027832,High,ACT NOW,14,3,20.15,2,0.77,30,380,68.39999999999999,64.31864576959036,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,CHIPS_100G,0.882772689383662,High,ACT NOW,31,0,39.0,2,0.769,56,240,72.0,63.55963363562367,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,RICE_5KG,0.6208468540176519,Medium,REVIEW,10,0,11.43,5,0.852,51,840,100.8,62.58136288497931,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,EGGS_12,0.9105942396014743,High,ACT NOW,23,5,31.65,2,0.965,45,380,68.39999999999999,62.284645988740834,Urgent replenishment,No supplier escalation,Pause or review promotion until inventory is secured
+Matunga,EGGS_12,0.8989397062031542,High,ACT NOW,14,4,21.23,2,0.772,31,380,68.39999999999999,61.48747590429574,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,MILK_1L,0.8044364721629915,High,ACT NOW,55,8,69.7,1,0.9,24,476,76.16,61.26588171993343,Urgent replenishment,Confirm capacity and delivery date,Pause or review promotion until inventory is secured
+Sion,MILK_1L,0.9256597899681255,High,ACT NOW,41,4,50.42,1,0.972,19,408,65.28,60.42707108911923,Urgent replenishment,No supplier escalation,No active promotion
+Sion,ICE_CREAM,0.8818053635055787,High,ACT NOW,9,6,16.14,2,0.757,23,240,67.2,59.25732042757489,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,BREAD,0.9599370329262016,High,ACT NOW,18,9,33.22,1,0.815,16,294,58.800000000000004,56.44429753606066,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,ICE_CREAM,0.8378777917293488,High,ACT NOW,15,8,24.75,2,0.92,34,240,67.2,56.30538760421224,Urgent replenishment,Confirm capacity and delivery date,Pause or review promotion until inventory is secured
+Wadala,EGGS_12,0.8172034243835191,High,ACT NOW,24,0,27.75,2,0.839,39,380,68.39999999999999,55.8967142278327,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,BREAD,0.9212957679116375,High,ACT NOW,27,9,42.83,1,0.915,18,294,58.800000000000004,54.17219115320429,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Sion,DETERGENT_1KG,0.6155666855066508,Medium,REVIEW,9,2,12.24,4,0.951,41,360,86.39999999999999,53.184961627774626,Plan replenishment,No supplier escalation,No active promotion
+Matunga,MILK_1L,0.60506860772249,Medium,REVIEW,32,29,68.1,1,0.95,24,544,87.04,52.66517161616554,Plan replenishment,No supplier escalation,Increase stock monitoring during promotion
+Dadar,DETERGENT_1KG,0.609534484393504,Medium,REVIEW,10,0,11.85,4,0.955,41,360,86.39999999999999,52.66377945159874,Plan replenishment,No supplier escalation,No active promotion
+Wadala,BREAD,0.8917561190858626,High,ACT NOW,23,14,43.98,1,0.795,18,294,58.800000000000004,52.43525980224872,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,CHIPS_100G,0.4772806035737225,Medium,REVIEW,34,10,55.33,2,0.774,78,360,108.0,51.54630518596203,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,ICE_CREAM,0.38156877931627314,Low,MONITOR,28,4,35.43,2,0.864,47,480,134.4,51.282843940107114,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,EGGS_12,0.7310675221763039,High,ACT NOW,18,4,25.91,2,0.892,36,380,68.39999999999999,50.00501851685918,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,BANANA_1KG,0.8778933442171096,High,ACT NOW,24,7,34.24,1,0.79,13,220,55.0,48.28413393194103,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,BREAD,0.9486862759526848,High,ACT NOW,31,8,44.44,1,0.815,18,252,50.400000000000006,47.81378830801532,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,BREAD,0.9358614065427872,High,ACT NOW,23,9,37.96,1,0.932,16,252,50.400000000000006,47.16741488975648,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,BANANA_1KG,0.6807037716365101,Medium,REVIEW,21,12,37.38,1,0.896,14,275,68.75,46.79838430001007,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,EGGS_12,0.8985655991091019,High,ACT NOW,18,0,20.09,2,0.788,29,285,51.3,46.09641523429693,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,ICE_CREAM,0.6841677975414228,Medium,REVIEW,12,6,19.49,2,0.804,26,240,67.2,45.97607599478361,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,ICE_CREAM,0.6725682083370421,Medium,REVIEW,15,3,19.57,2,0.947,27,240,67.2,45.196583600249234,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,CHIPS_100G,0.9928215406275386,High,ACT NOW,22,3,29.88,2,0.988,45,150,45.0,44.67696932823924,Urgent replenishment,No supplier escalation,No active promotion
+Sion,MILK_1L,0.9939515392507271,High,ACT NOW,30,7,40.31,1,0.927,17,272,43.52,43.25677098819165,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,CHIPS_100G,0.9546386425947032,High,ACT NOW,33,0,37.22,2,0.986,53,150,45.0,42.95873891676165,Urgent replenishment,No supplier escalation,No active promotion
+Dadar,EGGS_12,0.8308362227516335,High,ACT NOW,17,5,24.28,2,0.896,34,285,51.3,42.621898227158795,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,RICE_5KG,0.8201128032130984,High,ACT NOW,6,2,8.27,5,0.809,37,420,50.4,41.33368528194016,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,MILK_1L,0.9444393431731566,High,ACT NOW,20,24,47.55,1,0.786,17,272,43.52,41.102000214895774,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,BREAD,0.9742771946335882,High,ACT NOW,10,19,33.09,1,0.897,15,210,42.0,40.9196421746107,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,BANANA_1KG,0.5934546121903607,Medium,REVIEW,24,4,32.3,1,0.819,12,275,68.75,40.8000045880873,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,EGGS_12,0.794190669292361,High,ACT NOW,15,9,26.45,2,0.91,36,285,51.3,40.74198133469812,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,BREAD,0.9391654066344339,High,ACT NOW,24,4,32.14,1,0.956,14,210,42.0,39.44494707864622,Urgent replenishment,No supplier escalation,No active promotion
+Sion,MILK_1L,0.8764969547756679,High,ACT NOW,47,0,50.8,1,0.977,17,272,43.52,38.14514747183707,Urgent replenishment,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,0.9209263381398866,High,ACT NOW,20,7,29.27,1,0.871,12,165,41.25,37.98821144827032,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,ICE_CREAM,0.5594578489791363,Medium,REVIEW,16,7,24.62,2,0.887,33,240,67.2,37.59556745139796,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,BANANA_1KG,0.9047563284575506,High,ACT NOW,15,11,28.85,1,0.785,11,165,41.25,37.321198548873966,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,RICE_5KG,0.7211988729569409,High,ACT NOW,9,0,9.37,5,0.983,41,420,50.4,36.34842319702982,Urgent replenishment,No supplier escalation,No active promotion
+Matunga,ICE_CREAM,0.3518042964010355,Low,MONITOR,15,7,24.55,2,0.803,33,360,100.80000000000001,35.46187307722438,Normal monitoring,No supplier escalation,No active promotion
+Matunga,DETERGENT_1KG,0.8158442305897156,High,ACT NOW,6,2,8.71,4,0.911,30,180,43.199999999999996,35.24447076147571,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,RICE_5KG,0.6978035315885647,Medium,REVIEW,5,0,5.86,5,0.95,27,420,50.4,35.16929799206366,Plan replenishment,No supplier escalation,No active promotion
+Matunga,DETERGENT_1KG,0.810775265078192,High,ACT NOW,6,2,8.34,4,0.908,29,180,43.199999999999996,35.02549145137789,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,RICE_5KG,0.6772887615875209,Medium,REVIEW,6,2,8.96,5,0.906,40,420,50.4,34.13535358401106,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,RICE_5KG,0.6694206649715893,Medium,REVIEW,8,3,11.53,5,0.889,50,420,50.4,33.738801514568095,Plan replenishment,Confirm capacity and delivery date,Increase stock monitoring during promotion
+Dadar,DETERGENT_1KG,0.7620949542215156,High,ACT NOW,7,1,8.09,4,0.79,28,180,43.199999999999996,32.92250202236947,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,RICE_5KG,0.6464645873561292,Medium,REVIEW,5,1,6.44,5,0.823,29,420,50.4,32.58181520274891,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,CHIPS_100G,0.9034277864932139,High,ACT NOW,21,9,33.34,2,0.889,46,120,36.0,32.5234003137557,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,BREAD,0.3196918930265316,Low,MONITOR,30,18,59.71,1,0.868,24,504,100.80000000000001,32.22494281707439,Normal monitoring,No supplier escalation,No active promotion
+Sion,EGGS_12,0.928985842226644,High,ACT NOW,11,13,25.06,2,0.894,35,190,34.199999999999996,31.77131580415122,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,RICE_5KG,0.6235920793539627,Medium,REVIEW,10,2,12.18,5,0.764,52,420,50.4,31.42904079943972,Plan replenishment,Confirm capacity and delivery date,Increase stock monitoring during promotion
+Dadar,ICE_CREAM,0.464509034899146,Medium,REVIEW,23,0,24.25,2,0.883,32,240,67.2,31.215007145222614,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,EGGS_12,0.9124976716197434,High,ACT NOW,14,6,21.1,2,0.79,30,190,34.199999999999996,31.20742036939522,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,CHIPS_100G,0.48849449207288653,Medium,REVIEW,28,5,39.07,2,0.807,54,210,63.0,30.775153000591853,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,RICE_5KG,0.6070685983995924,Medium,REVIEW,5,2,7.63,5,0.904,34,420,50.4,30.596257359339454,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,BANANA_1KG,0.7408891224567159,High,ACT NOW,21,12,35.36,1,0.819,12,165,41.25,30.56167630133953,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,BANANA_1KG,0.7362098882097114,High,ACT NOW,26,0,28.07,1,0.838,10,165,41.25,30.368657888650596,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,ICE_CREAM,0.8866734687482672,High,ACT NOW,11,3,14.85,2,0.786,21,120,33.6,29.792228549941782,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,RICE_5KG,0.5872336237276554,Medium,REVIEW,3,3,6.67,5,0.906,30,420,50.4,29.596574635873832,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,CHIPS_100G,0.8185491697162119,High,ACT NOW,30,2,35.04,2,0.976,48,120,36.0,29.46777010978363,Urgent replenishment,No supplier escalation,No active promotion
+Matunga,DETERGENT_1KG,0.6576696945538454,Medium,REVIEW,9,1,10.44,4,0.929,35,180,43.199999999999996,28.411330804726116,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,RICE_5KG,0.5635016283123521,Medium,REVIEW,10,2,12.29,5,0.819,53,420,50.4,28.400482066942544,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,RICE_5KG,0.5628300444587444,Medium,REVIEW,10,1,11.57,5,0.954,50,420,50.4,28.366634240720717,Plan replenishment,No supplier escalation,No active promotion
+Matunga,RICE_5KG,0.5608228050428651,Medium,REVIEW,5,2,7.73,5,0.872,34,420,50.4,28.2654693741604,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,DETERGENT_1KG,0.6517790737729127,Medium,REVIEW,6,5,11.26,4,0.988,38,180,43.199999999999996,28.156855986989825,Plan replenishment,No supplier escalation,No active promotion
+Dadar,RICE_5KG,0.5154317660860579,Medium,REVIEW,10,0,10.73,5,0.931,47,420,50.4,25.977761010737318,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,EGGS_12,0.7568730014613676,High,ACT NOW,17,7,25.27,2,0.757,34,190,34.199999999999996,25.885056649978768,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,ICE_CREAM,0.7576705468383296,High,ACT NOW,19,0,19.44,2,0.848,26,120,33.6,25.457730373767873,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,RICE_5KG,0.5031889810275784,Medium,REVIEW,10,2,12.79,5,0.809,55,420,50.4,25.36072464378995,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,DETERGENT_1KG,0.5609719374929959,Medium,REVIEW,9,3,12.04,4,0.92,40,180,43.199999999999996,24.23398769969742,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,RICE_5KG,0.47587843848073574,Medium,REVIEW,11,1,12.67,5,0.78,55,420,50.4,23.98427329942908,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,ICE_CREAM,0.3557890445927532,Low,MONITOR,15,7,23.51,2,0.972,31,240,67.2,23.909023796633015,Normal monitoring,No supplier escalation,No active promotion
+Dadar,CHIPS_100G,0.8782323366163445,High,ACT NOW,21,9,32.56,2,0.771,45,90,27.0,23.7122730886413,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,DETERGENT_1KG,0.5290378577166993,Medium,REVIEW,11,0,11.21,4,0.89,37,180,43.199999999999996,22.854435453361408,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,MILK_1L,0.6907440170196474,Medium,REVIEW,55,0,57.12,1,0.784,17,204,32.64,22.54588471552129,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,CHIPS_100G,0.8101364041347955,High,ACT NOW,36,0,38.04,2,0.878,51,90,27.0,21.873682911639477,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,RICE_5KG,0.4236213014565394,Medium,REVIEW,9,0,9.08,5,0.953,39,420,50.4,21.350513593409588,Plan replenishment,No supplier escalation,No active promotion
+Wadala,BREAD,0.6241381826311423,Medium,REVIEW,39,18,60.66,1,0.833,19,168,33.6,20.97104293640638,Plan replenishment,Confirm capacity and delivery date,Increase stock monitoring during promotion
+Sion,MILK_1L,0.9562032180733784,High,ACT NOW,39,5,45.64,1,0.844,15,136,21.76,20.806982025276714,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,BANANA_1KG,0.7484419900643592,High,ACT NOW,40,0,41.68,1,0.766,13,110,27.5,20.58215472676988,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Sion,ICE_CREAM,0.6023721897865117,Medium,REVIEW,11,8,19.91,2,0.908,26,120,33.6,20.239705576826797,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,BREAD,0.8018306950389349,High,ACT NOW,39,15,56.68,1,0.898,18,126,25.200000000000003,20.20613351498116,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Wadala,CHIPS_100G,0.7353766043278789,High,ACT NOW,33,8,43.65,2,0.94,58,90,27.0,19.85516831685273,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,RICE_5KG,0.38958184646343236,Low,MONITOR,12,1,13.14,5,0.961,56,420,50.4,19.63492506175699,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,BREAD,0.38065094989780046,Low,MONITOR,33,16,54.91,1,0.86,18,252,50.400000000000006,19.184807874849145,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BREAD,0.3785909289013571,Low,MONITOR,40,6,51.28,1,0.83,17,252,50.400000000000006,19.0809828166284,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,0.49762302185364266,Medium,REVIEW,28,9,40.02,2,0.818,53,120,36.0,17.914428786731136,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,CHIPS_100G,0.639380845490078,Medium,REVIEW,35,6,43.09,2,0.851,57,90,27.0,17.263282828232107,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,EGGS_12,0.9458645379212879,High,ACT NOW,13,2,15.86,2,0.959,23,95,17.099999999999998,16.17428359845402,Urgent replenishment,No supplier escalation,No active promotion
+Matunga,EGGS_12,0.46519615234543576,Medium,REVIEW,17,8,26.96,2,0.841,35,190,34.199999999999996,15.9097084102139,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,BANANA_1KG,0.5643469769855111,Medium,REVIEW,32,0,33.35,1,0.941,10,110,27.5,15.519541867101553,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,ICE_CREAM,0.42025451149818743,Medium,REVIEW,19,3,22.24,2,0.872,28,120,33.6,14.120551586339099,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,BANANA_1KG,0.5037260354291614,Medium,REVIEW,20,8,29.28,1,0.973,9,110,27.5,13.852465974301937,Plan replenishment,No supplier escalation,No active promotion
+Wadala,EGGS_12,0.7653860319250569,High,ACT NOW,15,10,25.01,2,0.795,33,95,17.099999999999998,13.088101145918472,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,BANANA_1KG,0.9488776972907941,High,ACT NOW,16,8,24.15,1,0.766,9,55,13.75,13.047068337748419,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,CHIPS_100G,0.687895612193052,Medium,REVIEW,34,5,40.94,2,0.83,53,60,18.0,12.382121019474935,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,CHIPS_100G,0.19463700003053871,Low,MONITOR,32,15,53.41,2,0.945,71,210,63.0,12.262131001923938,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BANANA_1KG,0.8366723266466696,High,ACT NOW,16,8,24.92,1,0.811,8,55,13.75,11.504244491391706,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,EGGS_12,0.6193802389951344,Medium,REVIEW,19,7,26.89,2,0.777,35,95,17.099999999999998,10.591402086816796,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,CHIPS_100G,0.35613092717667894,Low,MONITOR,32,10,44.84,2,0.952,58,90,27.0,9.615535033770332,Normal monitoring,No supplier escalation,No active promotion
+Wadala,MILK_1L,0.28126119774048713,Low,MONITOR,50,10,62.72,1,0.751,17,204,32.64,9.1803654942495,Normal monitoring,No supplier escalation,No active promotion
+Sion,CHIPS_100G,0.979942500487523,High,ACT NOW,21,4,25.4,2,0.825,35,30,9.0,8.819482504387707,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,BREAD,0.48981789134762876,Medium,REVIEW,34,7,42.11,1,0.945,12,84,16.8,8.228940574640163,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,BANANA_1KG,0.2944216107750065,Low,MONITOR,25,6,32.36,1,0.95,9,110,27.5,8.096594296312679,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BREAD,0.481344968202886,Medium,REVIEW,37,8,46.42,1,0.801,13,84,16.8,8.086595465808486,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,BREAD,0.9560845057029361,High,ACT NOW,28,7,35.11,1,0.78,12,42,8.4,8.031109847904665,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,BREAD,0.8578251041150662,High,ACT NOW,36,10,46.21,1,0.751,14,42,8.4,7.205730874566556,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,BREAD,0.4143673143231501,Medium,REVIEW,29,15,45.69,1,0.879,13,84,16.8,6.961370880628922,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,CHIPS_100G,0.3698102376374012,Low,MONITOR,20,17,38.83,2,0.988,50,60,18.0,6.656584277473221,Normal monitoring,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,0.6623782113283074,Medium,REVIEW,34,5,39.23,2,0.759,50,30,9.0,5.961403901954767,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,BREAD,0.6991447662232014,Medium,REVIEW,29,6,35.61,1,0.761,10,42,8.4,5.872816036274893,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,CHIPS_100G,0.6455114131583896,Medium,REVIEW,40,10,50.15,2,0.848,64,30,9.0,5.809602718425506,Plan replenishment,Confirm capacity and delivery date,Increase stock monitoring during promotion
+Wadala,EGGS_12,0.28608331677083754,Low,MONITOR,22,9,31.25,2,0.983,39,95,17.099999999999998,4.892024716781322,Normal monitoring,No supplier escalation,No active promotion
+Dadar,MILK_1L,0.057847820306516515,Low,MONITOR,57,8,67.26,1,0.796,17,204,32.64,1.888152854804699,Normal monitoring,No supplier escalation,No active promotion
+Dadar,MILK_1L,0.050257856674382144,Low,MONITOR,65,22,89.01,1,0.78,23,204,32.64,1.6404164418518332,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Dadar,MILK_1L,0.9910360243509051,High,ACT NOW,34,7,40.54,1,0.792,14,0,0.0,0.0,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,CHIPS_100G,0.9688920572195301,High,ACT NOW,24,6,29.15,2,0.769,39,0,0.0,0.0,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,MILK_1L,0.9486934923965475,High,ACT NOW,28,18,42.7,1,0.839,11,0,0.0,0.0,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,MILK_1L,0.9203529289727232,High,ACT NOW,60,8,66.86,1,0.836,18,0,0.0,0.0,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Wadala,CHIPS_100G,0.9189408585141521,High,ACT NOW,22,11,30.48,2,0.815,38,0,0.0,0.0,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,CHIPS_100G,0.900255009011432,High,ACT NOW,32,2,33.18,2,0.795,43,0,0.0,0.0,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,CHIPS_100G,0.8926413033405138,High,ACT NOW,26,4,22.96,2,0.942,25,0,0.0,0.0,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,MILK_1L,0.8901442102090391,High,ACT NOW,56,0,51.77,1,0.955,12,0,0.0,0.0,Urgent replenishment,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,0.8703044979368355,High,ACT NOW,22,16,37.0,2,0.98,47,0,0.0,0.0,Urgent replenishment,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,0.8690228606039566,High,ACT NOW,24,3,23.79,2,0.8,29,0,0.0,0.0,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,BANANA_1KG,0.8674425601184211,High,ACT NOW,23,7,26.8,1,0.934,6,0,0.0,0.0,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,ICE_CREAM,0.8547515962816535,High,ACT NOW,13,5,17.79,2,0.889,24,0,0.0,0.0,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,CHIPS_100G,0.8113373448788777,High,ACT NOW,29,8,35.2,2,0.815,44,0,0.0,0.0,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,ICE_CREAM,0.7995979968514074,High,ACT NOW,18,0,16.86,2,0.863,22,0,0.0,0.0,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,DETERGENT_1KG,0.7980783899220335,High,ACT NOW,10,2,11.83,4,0.916,40,0,0.0,0.0,Urgent replenishment,Confirm capacity and delivery date,Pause or review promotion until inventory is secured
+Sion,EGGS_12,0.7861882003982813,High,ACT NOW,32,5,32.3,2,0.76,38,0,0.0,0.0,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Matunga,ICE_CREAM,0.7861286763817047,High,ACT NOW,11,2,12.67,2,0.803,17,0,0.0,0.0,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,BANANA_1KG,0.7857673019720274,High,ACT NOW,30,2,26.85,1,0.928,4,0,0.0,0.0,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,BREAD,0.7741092397727248,High,ACT NOW,31,10,38.77,1,0.783,9,0,0.0,0.0,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Wadala,BANANA_1KG,0.7714816997243477,High,ACT NOW,25,15,36.8,1,0.801,8,0,0.0,0.0,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,CHIPS_100G,0.7519825026537067,High,ACT NOW,30,3,29.51,2,0.779,36,0,0.0,0.0,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,RICE_5KG,0.7496243042024594,High,ACT NOW,5,3,7.3,5,0.807,32,0,0.0,0.0,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,DETERGENT_1KG,0.7473502271727505,High,ACT NOW,5,4,8.82,4,0.901,30,0,0.0,0.0,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,RICE_5KG,0.7400096199749833,High,ACT NOW,5,2,6.83,5,0.908,31,0,0.0,0.0,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Sion,RICE_5KG,0.7377822046115065,High,ACT NOW,9,0,6.47,5,0.756,27,0,0.0,0.0,Urgent replenishment,Critical: Expedite or find alternate supplier,Pause or review promotion until inventory is secured
+Sion,CHIPS_100G,0.7257390560559944,High,ACT NOW,32,2,24.98,2,0.781,25,0,0.0,0.0,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Matunga,BREAD,0.7179432166227558,High,REVIEW,24,10,23.72,1,0.848,0,0,0.0,0.0,Verify inbound supply and forecast,Critical: Expedite or find alternate supplier,No active promotion
+Sion,EGGS_12,0.7153407102536828,High,ACT NOW,22,8,26.56,2,0.757,32,0,0.0,0.0,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Sion,ICE_CREAM,0.7116898507383126,High,ACT NOW,9,8,15.21,2,0.938,19,0,0.0,0.0,Urgent replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,EGGS_12,0.7006776456115867,High,ACT NOW,23,10,30.59,2,0.894,38,0,0.0,0.0,Urgent replenishment,Critical: Expedite or find alternate supplier,No active promotion
+Dadar,DETERGENT_1KG,0.6956516009873959,Medium,REVIEW,7,2,8.78,4,0.781,30,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,ICE_CREAM,0.6926287756255152,Medium,REVIEW,14,4,15.2,2,0.763,18,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,BREAD,0.6907892776465752,Medium,REVIEW,33,2,32.76,1,0.829,7,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,EGGS_12,0.6904098552198294,Medium,REVIEW,20,3,22.41,2,0.799,28,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,DETERGENT_1KG,0.6884938513092186,Medium,REVIEW,9,5,13.86,4,0.877,46,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,Increase stock monitoring during promotion
+Wadala,EGGS_12,0.6880621653101868,Medium,REVIEW,21,20,37.96,2,0.923,46,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,Increase stock monitoring during promotion
+Sion,CHIPS_100G,0.6878102457790793,Medium,REVIEW,24,10,29.38,2,0.925,34,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,BANANA_1KG,0.682956243007059,Medium,REVIEW,22,19,36.71,1,0.897,7,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,EGGS_12,0.6821716041379781,Medium,REVIEW,31,3,29.69,2,0.764,35,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,BANANA_1KG,0.6821318766397603,Medium,REVIEW,23,3,25.21,1,0.899,7,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,CHIPS_100G,0.680471051321833,Medium,REVIEW,29,4,30.46,2,0.92,37,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,DETERGENT_1KG,0.6753090207307515,Medium,REVIEW,8,1,7.77,4,0.865,26,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,RICE_5KG,0.6746377475850354,Medium,REVIEW,9,0,7.55,5,0.795,32,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,RICE_5KG,0.6707398718642391,Medium,REVIEW,6,3,8.52,5,0.948,37,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,Increase stock monitoring during promotion
+Matunga,ICE_CREAM,0.6692169123248296,Medium,REVIEW,19,2,19.32,2,0.988,24,0,0.0,0.0,Plan replenishment,No supplier escalation,No active promotion
+Sion,BREAD,0.6647108639481183,Medium,REVIEW,33,6,37.75,1,0.775,9,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,DETERGENT_1KG,0.6622658274634294,Medium,REVIEW,7,3,7.93,4,0.81,25,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,DETERGENT_1KG,0.6555515521386186,Medium,REVIEW,7,2,6.68,4,0.957,21,0,0.0,0.0,Plan replenishment,No supplier escalation,No active promotion
+Dadar,RICE_5KG,0.6546338630479072,Medium,REVIEW,5,2,5.51,5,0.918,24,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,RICE_5KG,0.6490943552297149,Medium,REVIEW,9,0,7.53,5,0.762,32,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,BREAD,0.6382559532330517,Medium,REVIEW,31,12,37.76,1,0.841,6,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,ICE_CREAM,0.6336888908016789,Medium,REVIEW,14,8,20.49,2,0.855,25,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,DETERGENT_1KG,0.6325169357826478,Medium,REVIEW,7,3,8.9,4,0.98,29,0,0.0,0.0,Plan replenishment,No supplier escalation,No active promotion
+Sion,DETERGENT_1KG,0.6308419706665246,Medium,REVIEW,7,4,10.6,4,0.81,35,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,EGGS_12,0.6292919108330997,Medium,REVIEW,16,9,22.35,2,0.944,27,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,DETERGENT_1KG,0.6282868413469636,Medium,REVIEW,9,1,8.26,4,0.817,27,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,DETERGENT_1KG,0.6186308332290876,Medium,REVIEW,13,3,14.42,4,0.79,46,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,Increase stock monitoring during promotion
+Wadala,RICE_5KG,0.6173573762021982,Medium,REVIEW,9,2,9.68,5,0.779,41,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,BANANA_1KG,0.6158295128161125,Medium,REVIEW,27,8,28.24,1,0.835,3,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,BREAD,0.6152427444915793,Medium,REVIEW,25,18,42.35,1,0.841,11,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,DETERGENT_1KG,0.6090708755357637,Medium,REVIEW,10,2,11.66,4,0.877,38,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,CHIPS_100G,0.6079002683833071,Medium,REVIEW,29,3,27.38,2,0.75,31,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,RICE_5KG,0.6074650539288851,Medium,REVIEW,7,3,9.27,5,0.862,40,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,BREAD,0.6001312848369659,Medium,REVIEW,37,10,42.23,1,0.975,8,0,0.0,0.0,Plan replenishment,No supplier escalation,No active promotion
+Matunga,DETERGENT_1KG,0.6001001943194241,Medium,REVIEW,11,3,9.5,4,0.864,28,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,Increase stock monitoring during promotion
+Sion,DETERGENT_1KG,0.5966755932180952,Medium,REVIEW,10,1,9.96,4,0.768,32,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,ICE_CREAM,0.592858176292026,Medium,REVIEW,12,6,14.84,2,0.979,17,0,0.0,0.0,Plan replenishment,No supplier escalation,No active promotion
+Wadala,MILK_1L,0.5909203633307796,Medium,REVIEW,51,16,58.36,1,0.781,9,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,RICE_5KG,0.5891437584114407,Medium,REVIEW,5,2,6.94,5,0.892,30,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,ICE_CREAM,0.5819023457047495,Medium,REVIEW,18,1,15.31,2,0.796,17,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,RICE_5KG,0.5815616845688721,Medium,REVIEW,10,1,9.31,5,0.83,39,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,ICE_CREAM,0.5808096511006093,Medium,REVIEW,14,5,16.98,2,0.93,20,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,BREAD,0.5807052286302408,Medium,REVIEW,23,17,24.42,1,0.791,0,0,0.0,0.0,Monitor inventory closely,Confirm capacity and delivery date,No active promotion
+Wadala,DETERGENT_1KG,0.5799288126255817,Medium,REVIEW,12,3,12.76,4,0.963,41,0,0.0,0.0,Plan replenishment,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,0.5741397357880647,Medium,REVIEW,29,5,33.02,1,0.888,9,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,RICE_5KG,0.5690946652130328,Medium,REVIEW,6,3,6.36,5,0.939,26,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,EGGS_12,0.5626796746840116,Medium,REVIEW,20,6,24.77,2,0.953,31,0,0.0,0.0,Plan replenishment,No supplier escalation,No active promotion
+Sion,BREAD,0.561651383983357,Medium,REVIEW,41,6,44.65,1,0.965,10,0,0.0,0.0,Plan replenishment,No supplier escalation,No active promotion
+Wadala,RICE_5KG,0.5613870824770899,Medium,REVIEW,7,4,10.14,5,0.766,43,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,DETERGENT_1KG,0.5612834628787339,Medium,REVIEW,12,2,12.42,4,0.958,40,0,0.0,0.0,Plan replenishment,No supplier escalation,No active promotion
+Sion,RICE_5KG,0.5608994636707472,Medium,REVIEW,6,1,6.36,5,0.911,27,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,EGGS_12,0.5557778588673989,Medium,REVIEW,26,6,30.53,2,0.825,38,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,Increase stock monitoring during promotion
+Sion,ICE_CREAM,0.5551613966104617,Medium,REVIEW,14,6,16.85,2,0.836,19,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,DETERGENT_1KG,0.55513463445275,Medium,REVIEW,11,0,10.51,4,0.974,35,0,0.0,0.0,Plan replenishment,No supplier escalation,No active promotion
+Dadar,BREAD,0.5477255476358297,Medium,REVIEW,36,6,36.21,1,0.94,6,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,ICE_CREAM,0.5386380781327769,Medium,REVIEW,12,3,12.43,2,0.881,14,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,RICE_5KG,0.5373897787942217,Medium,REVIEW,7,2,6.36,5,0.929,26,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,DETERGENT_1KG,0.5351351911498787,Medium,REVIEW,11,1,10.9,4,0.851,35,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,RICE_5KG,0.5334565473704004,Medium,REVIEW,10,0,8.09,5,0.987,34,0,0.0,0.0,Plan replenishment,No supplier escalation,No active promotion
+Wadala,MILK_1L,0.529368798883299,Medium,REVIEW,54,14,52.1,1,0.977,2,0,0.0,0.0,Plan replenishment,No supplier escalation,No active promotion
+Sion,DETERGENT_1KG,0.5240555082706159,Medium,REVIEW,10,2,10.55,4,0.855,34,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,BANANA_1KG,0.5240016558067409,Medium,REVIEW,31,13,31.76,1,0.893,0,0,0.0,0.0,Monitor inventory closely,Confirm capacity and delivery date,Increase stock monitoring during promotion
+Dadar,DETERGENT_1KG,0.5230732730585962,Medium,REVIEW,13,1,9.85,4,0.872,30,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,DETERGENT_1KG,0.5229604463408167,Medium,REVIEW,10,1,10.77,4,0.986,36,0,0.0,0.0,Plan replenishment,No supplier escalation,No active promotion
+Dadar,DETERGENT_1KG,0.521597254421258,Medium,REVIEW,6,4,8.27,4,0.963,27,0,0.0,0.0,Plan replenishment,No supplier escalation,No active promotion
+Dadar,ICE_CREAM,0.5176292321034204,Medium,REVIEW,26,4,23.06,2,0.89,25,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,Increase stock monitoring during promotion
+Dadar,RICE_5KG,0.5170190727302273,Medium,REVIEW,7,2,7.66,5,0.976,33,0,0.0,0.0,Plan replenishment,No supplier escalation,No active promotion
+Matunga,RICE_5KG,0.5078949092904156,Medium,REVIEW,9,2,9.13,5,0.848,38,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,RICE_5KG,0.505647373666573,Medium,REVIEW,8,2,7.91,5,0.918,33,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,DETERGENT_1KG,0.5047697903522487,Medium,REVIEW,11,0,7.82,4,0.759,24,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,CHIPS_100G,0.5008799606954959,Medium,REVIEW,28,5,28.82,2,0.964,33,0,0.0,0.0,Plan replenishment,No supplier escalation,No active promotion
+Matunga,RICE_5KG,0.498841157000107,Medium,REVIEW,10,2,10.43,5,0.859,44,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,Increase stock monitoring during promotion
+Wadala,MILK_1L,0.4960784114454562,Medium,REVIEW,52,16,58.41,1,0.977,8,0,0.0,0.0,Plan replenishment,No supplier escalation,No active promotion
+Wadala,RICE_5KG,0.49142331634359626,Medium,REVIEW,10,2,10.49,5,0.932,44,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,CHIPS_100G,0.49002221888860625,Medium,REVIEW,26,8,29.79,2,0.754,34,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,DETERGENT_1KG,0.48852483394528523,Medium,REVIEW,8,2,7.15,4,0.906,22,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,RICE_5KG,0.48631972327555417,Medium,REVIEW,10,3,10.44,5,0.812,43,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,Increase stock monitoring during promotion
+Sion,CHIPS_100G,0.485657110200971,Medium,REVIEW,24,13,35.93,2,0.97,44,0,0.0,0.0,Plan replenishment,No supplier escalation,No active promotion
+Sion,RICE_5KG,0.4810563043724215,Medium,REVIEW,6,1,5.64,5,0.914,24,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,ICE_CREAM,0.4810032781351741,Medium,REVIEW,21,2,21.73,2,0.804,27,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,BREAD,0.4795963308314358,Medium,REVIEW,38,5,34.95,1,0.93,3,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,DETERGENT_1KG,0.47923403032105255,Medium,REVIEW,9,3,8.98,4,0.839,27,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,DETERGENT_1KG,0.4768995186422196,Medium,REVIEW,15,1,11.32,4,0.899,34,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,MILK_1L,0.4733343597663091,Medium,REVIEW,47,11,52.11,1,0.862,9,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,ICE_CREAM,0.4724463244487571,Medium,REVIEW,19,4,16.12,2,0.971,16,0,0.0,0.0,Plan replenishment,No supplier escalation,No active promotion
+Sion,DETERGENT_1KG,0.47215581409783247,Medium,REVIEW,10,7,11.89,4,0.788,35,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,Increase stock monitoring during promotion
+Dadar,BANANA_1KG,0.4707564191035618,Medium,REVIEW,27,8,33.81,1,0.956,8,0,0.0,0.0,Plan replenishment,No supplier escalation,No active promotion
+Sion,RICE_5KG,0.46745401995390756,Medium,REVIEW,7,2,8.96,5,0.8,38,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,RICE_5KG,0.4660457136106667,Medium,REVIEW,11,0,8.51,5,0.917,35,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,RICE_5KG,0.4642272145375427,Medium,REVIEW,8,1,6.42,5,0.832,27,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,DETERGENT_1KG,0.4555218132283012,Medium,REVIEW,8,3,7.76,4,0.884,24,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,BANANA_1KG,0.45532004050376584,Medium,REVIEW,30,4,30.34,1,0.807,5,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,DETERGENT_1KG,0.4543078948339528,Medium,REVIEW,9,1,6.17,4,0.943,18,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,RICE_5KG,0.4528501785265375,Medium,REVIEW,6,1,4.74,5,0.911,19,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,ICE_CREAM,0.44508081279587747,Medium,REVIEW,12,9,17.12,2,0.908,19,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,ICE_CREAM,0.44483472278021047,Medium,REVIEW,16,0,11.75,2,0.85,12,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,RICE_5KG,0.44304283246598625,Medium,REVIEW,10,2,10.32,5,0.852,43,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,RICE_5KG,0.4389586543169285,Medium,REVIEW,7,0,4.56,5,0.905,18,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,ICE_CREAM,0.43761843113561766,Medium,REVIEW,14,9,22.15,2,0.906,28,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,DETERGENT_1KG,0.43351782823106266,Medium,REVIEW,14,2,12.27,4,0.778,38,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,DETERGENT_1KG,0.4330229183990234,Medium,REVIEW,9,1,6.06,4,0.861,18,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,EGGS_12,0.4282618830640603,Medium,REVIEW,22,4,24.61,2,0.917,30,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,MILK_1L,0.4278785296210175,Medium,REVIEW,37,20,48.58,1,0.9,6,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,RICE_5KG,0.4231746244221704,Medium,REVIEW,8,0,7.4,5,0.815,31,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,BANANA_1KG,0.42306029372936754,Medium,REVIEW,39,6,42.65,1,0.834,9,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,DETERGENT_1KG,0.42205637658106676,Medium,REVIEW,10,2,11.06,4,0.908,36,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Dadar,CHIPS_100G,0.4217118363532752,Medium,REVIEW,27,10,34.78,2,0.896,42,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,RICE_5KG,0.42036933738185855,Medium,REVIEW,11,1,8.88,5,0.966,36,0,0.0,0.0,Plan replenishment,No supplier escalation,No active promotion
+Matunga,EGGS_12,0.4203551172314014,Medium,REVIEW,21,8,23.84,2,0.973,26,0,0.0,0.0,Plan replenishment,No supplier escalation,No active promotion
+Sion,DETERGENT_1KG,0.42012466668350334,Medium,REVIEW,9,5,11.29,4,0.845,35,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,MILK_1L,0.42003863872159425,Medium,REVIEW,46,5,42.71,1,0.988,4,0,0.0,0.0,Plan replenishment,No supplier escalation,No active promotion
+Sion,CHIPS_100G,0.41911890161383425,Medium,REVIEW,31,7,25.52,2,0.923,23,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,DETERGENT_1KG,0.416673289335148,Medium,REVIEW,11,2,10.75,4,0.938,33,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,RICE_5KG,0.41108067818836513,Medium,REVIEW,6,2,6.39,5,0.825,26,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,BANANA_1KG,0.4105930827415354,Medium,REVIEW,21,9,24.87,1,0.889,2,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Wadala,ICE_CREAM,0.4084827667007083,Medium,REVIEW,18,7,20.32,2,0.811,22,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Matunga,ICE_CREAM,0.40784835572017053,Medium,REVIEW,19,2,16.66,2,0.763,18,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,DETERGENT_1KG,0.40226799371969363,Medium,REVIEW,11,2,10.61,4,0.938,33,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,DETERGENT_1KG,0.40188659091867374,Medium,REVIEW,12,1,11.55,4,0.891,37,0,0.0,0.0,Plan replenishment,Confirm capacity and delivery date,No active promotion
+Sion,DETERGENT_1KG,0.3999463599890993,Low,MONITOR,11,3,10.29,4,0.831,31,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,RICE_5KG,0.3993958134252318,Low,MONITOR,11,2,11.13,5,0.756,46,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BREAD,0.39676713369452477,Low,MONITOR,43,2,39.23,1,0.855,6,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,DETERGENT_1KG,0.3960883666267519,Low,MONITOR,13,0,10.43,4,0.986,32,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BREAD,0.39366802953894015,Low,MONITOR,34,12,42.45,1,0.89,8,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,MILK_1L,0.3934114462150386,Low,MONITOR,41,29,61.03,1,0.756,9,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,DETERGENT_1KG,0.3931282834459803,Low,MONITOR,13,5,13.81,4,0.938,42,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Dadar,DETERGENT_1KG,0.39238632040744525,Low,MONITOR,10,2,10.28,4,0.945,33,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,RICE_5KG,0.3910601677346878,Low,MONITOR,8,1,8.25,5,0.978,35,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BANANA_1KG,0.39083488251779075,Low,MONITOR,21,9,29.96,1,0.972,7,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,DETERGENT_1KG,0.3884870917315989,Low,MONITOR,11,3,13.76,4,0.907,45,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,MILK_1L,0.38572029505353517,Low,MONITOR,41,18,52.23,1,0.764,8,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,RICE_5KG,0.3856922229252953,Low,MONITOR,11,2,8.57,5,0.887,33,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,RICE_5KG,0.3856129754133386,Low,MONITOR,7,2,7.14,5,0.857,29,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,RICE_5KG,0.3845970816953763,Low,MONITOR,11,1,9.04,5,0.917,37,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,RICE_5KG,0.38146487819997715,Low,MONITOR,12,2,11.82,5,0.96,49,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,RICE_5KG,0.37496732839824354,Low,MONITOR,8,1,7.58,5,0.955,31,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,RICE_5KG,0.37313057864919846,Low,MONITOR,10,1,6.81,5,0.815,27,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,0.3678958677461601,Low,MONITOR,29,6,34.66,2,0.9,43,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BREAD,0.36679559450329713,Low,MONITOR,40,11,40.96,1,0.805,2,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Dadar,RICE_5KG,0.3654432821463997,Low,MONITOR,10,2,9.48,5,0.909,39,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,DETERGENT_1KG,0.3643119449290575,Low,MONITOR,13,0,10.91,4,0.801,34,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,MILK_1L,0.3631520603336631,Low,MONITOR,62,3,62.1,1,0.953,14,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,RICE_5KG,0.36248790260386476,Low,MONITOR,10,1,8.02,5,0.851,33,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,DETERGENT_1KG,0.3589783509473145,Low,MONITOR,7,6,10.74,4,0.98,33,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,ICE_CREAM,0.3577269391782912,Low,MONITOR,23,5,27.03,2,0.979,34,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,CHIPS_100G,0.3576616235475023,Low,MONITOR,30,8,25.99,2,0.832,23,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,RICE_5KG,0.35504112312971753,Low,MONITOR,9,2,9.03,5,0.87,38,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,RICE_5KG,0.35498502495351053,Low,MONITOR,7,2,8.52,5,0.81,36,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,RICE_5KG,0.35040565137531016,Low,MONITOR,9,0,4.85,5,0.906,19,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,ICE_CREAM,0.3487617072378895,Low,MONITOR,20,12,25.84,2,0.944,28,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,CHIPS_100G,0.34796750465418214,Low,MONITOR,40,15,52.93,2,0.804,64,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Dadar,DETERGENT_1KG,0.3438998361015559,Low,MONITOR,11,5,11.45,4,0.862,34,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,RICE_5KG,0.3438728219958332,Low,MONITOR,9,1,5.87,5,0.846,23,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,RICE_5KG,0.3429340625783985,Low,MONITOR,11,1,7.79,5,0.88,30,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,ICE_CREAM,0.34125427024615224,Low,MONITOR,15,4,16.93,2,0.81,19,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,ICE_CREAM,0.3381132689131367,Low,MONITOR,23,3,22.61,2,0.86,26,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,DETERGENT_1KG,0.33442386199653507,Low,MONITOR,11,2,11.14,4,0.907,35,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,RICE_5KG,0.3338882774733924,Low,MONITOR,10,1,7.28,5,0.83,29,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,RICE_5KG,0.3281845933285555,Low,MONITOR,10,3,8.89,5,0.823,35,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,EGGS_12,0.3251104181727993,Low,MONITOR,16,13,24.45,2,0.944,27,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,EGGS_12,0.3230800412420107,Low,MONITOR,35,0,32.16,2,0.772,38,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,ICE_CREAM,0.32088780111313203,Low,MONITOR,32,3,33.55,2,0.915,41,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Dadar,RICE_5KG,0.3158454912711681,Low,MONITOR,11,0,8.32,5,0.932,34,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,ICE_CREAM,0.31536148061317426,Low,MONITOR,19,3,18.8,2,0.879,21,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,RICE_5KG,0.31505654041491776,Low,MONITOR,9,2,5.79,5,0.87,21,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,EGGS_12,0.3127998804679806,Low,MONITOR,16,10,17.21,2,0.887,15,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,DETERGENT_1KG,0.31056645077874384,Low,MONITOR,11,2,12.95,4,0.969,42,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,ICE_CREAM,0.3093093678018307,Low,MONITOR,18,1,15.49,2,0.881,16,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,RICE_5KG,0.30752931946073603,Low,MONITOR,9,1,7.92,5,0.896,32,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,RICE_5KG,0.3071112481571153,Low,MONITOR,8,1,6.35,5,0.808,25,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,MILK_1L,0.30556284370778136,Low,MONITOR,46,7,43.66,1,0.907,3,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,DETERGENT_1KG,0.3051722866882418,Low,MONITOR,12,3,11.53,4,0.781,35,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,ICE_CREAM,0.30191581551686386,Low,MONITOR,20,5,23.18,2,0.898,28,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,DETERGENT_1KG,0.2975946107886484,Low,MONITOR,9,5,10.54,4,0.973,32,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BREAD,0.2942965888015788,Low,MONITOR,37,21,56.65,1,0.979,13,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Matunga,RICE_5KG,0.293820503760316,Low,MONITOR,10,0,8.09,5,0.787,33,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,0.2916298888397842,Low,MONITOR,23,20,30.23,2,0.975,28,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,RICE_5KG,0.2913504253833032,Low,MONITOR,8,6,9.89,5,0.908,39,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,0.28626063967665066,Low,MONITOR,42,2,40.2,2,0.854,47,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,ICE_CREAM,0.28614370131175526,Low,MONITOR,19,7,20.04,2,0.967,21,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,ICE_CREAM,0.2855577637859176,Low,MONITOR,20,2,16.66,2,0.916,17,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,RICE_5KG,0.2835809888504881,Low,MONITOR,7,2,6.65,5,0.943,27,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,DETERGENT_1KG,0.28161870311032244,Low,MONITOR,11,3,12.01,4,0.97,38,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,DETERGENT_1KG,0.28039823291003446,Low,MONITOR,11,3,9.55,4,0.757,28,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,DETERGENT_1KG,0.27836433736215266,Low,MONITOR,14,4,13.4,4,0.811,40,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,ICE_CREAM,0.2752503550730673,Low,MONITOR,16,6,16.9,2,0.945,17,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,RICE_5KG,0.27289979186283997,Low,MONITOR,9,4,8.0,5,0.819,30,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,EGGS_12,0.2723301591515422,Low,MONITOR,35,8,37.35,2,0.809,42,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Matunga,BANANA_1KG,0.27179805929505024,Low,MONITOR,37,3,29.92,1,0.814,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,RICE_5KG,0.2710770866259221,Low,MONITOR,8,0,4.82,5,0.948,19,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,RICE_5KG,0.26997890542612113,Low,MONITOR,10,4,10.28,5,0.885,41,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,BANANA_1KG,0.2693169651313932,Low,MONITOR,33,7,35.87,1,0.814,5,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BREAD,0.26694869313405817,Low,MONITOR,33,7,29.09,1,0.895,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BREAD,0.26693660339069275,Low,MONITOR,36,5,31.93,1,0.818,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,DETERGENT_1KG,0.2664685244119677,Low,MONITOR,10,5,10.76,4,0.847,32,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,DETERGENT_1KG,0.26556074087434617,Low,MONITOR,13,7,18.59,4,0.921,59,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,DETERGENT_1KG,0.2649836843270229,Low,MONITOR,9,6,11.33,4,0.903,34,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,ICE_CREAM,0.263798830381051,Low,MONITOR,20,3,15.31,2,0.938,13,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,MILK_1L,0.26321786795737356,Low,MONITOR,50,8,52.79,1,0.788,8,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,RICE_5KG,0.2628096290659333,Low,MONITOR,6,2,4.63,5,0.786,18,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,EGGS_12,0.26214459787364264,Low,MONITOR,22,5,21.42,2,0.883,22,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,EGGS_12,0.26187398220167707,Low,MONITOR,25,10,26.55,2,0.931,27,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BREAD,0.2610433205025661,Low,MONITOR,42,3,41.28,1,0.848,7,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,ICE_CREAM,0.25951146872443415,Low,MONITOR,32,0,29.4,2,0.754,34,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,ICE_CREAM,0.25892927944474725,Low,MONITOR,22,1,17.35,2,0.98,17,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,DETERGENT_1KG,0.2587693718987304,Low,MONITOR,14,1,9.75,4,0.79,27,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,MILK_1L,0.25715844882879596,Low,MONITOR,43,11,45.18,1,0.835,4,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,RICE_5KG,0.2562910598556174,Low,MONITOR,12,0,6.31,5,0.76,23,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,RICE_5KG,0.2561393889053458,Low,MONITOR,11,2,7.27,5,0.753,27,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,ICE_CREAM,0.2546984609680299,Low,MONITOR,16,3,16.56,2,0.825,19,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,0.25312916879548214,Low,MONITOR,34,5,37.48,1,0.774,8,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,RICE_5KG,0.250999250743188,Low,MONITOR,13,1,10.11,5,0.956,40,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,EGGS_12,0.2509893562726806,Low,MONITOR,24,8,27.77,2,0.888,31,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BREAD,0.2507978888602478,Low,MONITOR,35,13,47.59,1,0.758,11,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,DETERGENT_1KG,0.25001816220148426,Low,MONITOR,12,0,6.44,4,0.987,17,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BREAD,0.24964835776233799,Low,MONITOR,41,4,36.77,1,0.919,2,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,ICE_CREAM,0.24651265615824805,Low,MONITOR,17,5,12.56,2,0.761,9,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,RICE_5KG,0.24436808728522771,Low,MONITOR,14,0,9.87,5,0.903,39,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BANANA_1KG,0.24333360856345676,Low,MONITOR,28,4,22.58,1,0.974,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,DETERGENT_1KG,0.24298117948856865,Low,MONITOR,12,2,8.67,4,0.851,24,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,RICE_5KG,0.24192972614530553,Low,MONITOR,5,4,6.07,5,0.863,24,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,DETERGENT_1KG,0.2414466002149135,Low,MONITOR,15,0,10.73,4,0.755,31,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,0.24064510887989307,Low,MONITOR,48,1,39.14,2,0.774,41,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BANANA_1KG,0.23965400258568523,Low,MONITOR,34,6,37.21,1,0.924,7,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,DETERGENT_1KG,0.23586848560238557,Low,MONITOR,12,3,10.75,4,0.983,31,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,ICE_CREAM,0.23578050247868,Low,MONITOR,18,2,14.4,2,0.835,13,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,0.23224271585844564,Low,MONITOR,41,4,41.13,2,0.827,48,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BANANA_1KG,0.23003627346987124,Low,MONITOR,27,6,27.92,1,0.867,2,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,RICE_5KG,0.22745920556550053,Low,MONITOR,12,1,7.39,5,0.794,27,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,0.22538047812125325,Low,MONITOR,29,12,33.12,2,0.88,35,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,ICE_CREAM,0.22353579696786924,Low,MONITOR,24,4,21.23,2,0.774,21,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,0.22327140139522098,Low,MONITOR,28,15,40.21,1,0.893,8,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,DETERGENT_1KG,0.22287917028898466,Low,MONITOR,11,3,8.75,4,0.759,24,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BANANA_1KG,0.22240026907590488,Low,MONITOR,42,3,41.98,1,0.776,7,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,BANANA_1KG,0.22078710884709493,Low,MONITOR,19,17,33.87,1,0.974,6,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,0.21823682959951773,Low,MONITOR,35,2,21.82,2,0.856,15,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,RICE_5KG,0.218212656592924,Low,MONITOR,10,0,6.62,5,0.86,26,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BREAD,0.21775819206011043,Low,MONITOR,36,12,37.89,1,0.794,1,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,ICE_CREAM,0.21625189901499892,Low,MONITOR,15,4,11.91,2,0.985,9,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,0.21323940969474015,Low,MONITOR,29,9,33.53,2,0.79,38,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BANANA_1KG,0.2131811072335041,Low,MONITOR,26,14,39.96,1,0.976,9,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,ICE_CREAM,0.21317986159072463,Low,MONITOR,16,8,20.0,2,0.972,21,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,RICE_5KG,0.21304008639540914,Low,MONITOR,10,0,6.22,5,0.982,24,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,EGGS_12,0.2086262394418619,Low,MONITOR,29,3,28.42,2,0.98,32,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,RICE_5KG,0.20602377214694084,Low,MONITOR,8,2,4.68,5,0.969,17,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,ICE_CREAM,0.20523835226329745,Low,MONITOR,17,3,16.24,2,0.766,17,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,0.20282753562697586,Low,MONITOR,36,4,29.71,1,0.775,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,RICE_5KG,0.20248467989417357,Low,MONITOR,10,1,8.13,5,0.837,32,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,DETERGENT_1KG,0.20228055294209302,Low,MONITOR,10,6,11.34,4,0.762,33,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,EGGS_12,0.19974369240119993,Low,MONITOR,21,7,18.15,2,0.896,15,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,RICE_5KG,0.19670401034418616,Low,MONITOR,8,4,6.13,5,0.956,22,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,DETERGENT_1KG,0.19623015651211387,Low,MONITOR,16,3,12.44,4,0.97,35,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Matunga,CHIPS_100G,0.19284846887905568,Low,MONITOR,42,7,24.65,2,0.815,12,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Matunga,EGGS_12,0.19271519233123915,Low,MONITOR,23,5,16.6,2,0.849,12,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,DETERGENT_1KG,0.19121966085646117,Low,MONITOR,25,1,18.6,4,0.836,54,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,MILK_1L,0.1905405841567552,Low,MONITOR,34,28,45.83,1,0.877,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,DETERGENT_1KG,0.1883246558917919,Low,MONITOR,11,4,10.48,4,0.841,30,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,DETERGENT_1KG,0.18750925300624371,Low,MONITOR,13,3,12.42,4,0.934,37,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,EGGS_12,0.18703475177113715,Low,MONITOR,29,0,25.39,2,0.939,28,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,CHIPS_100G,0.185979408313226,Low,MONITOR,36,6,25.46,2,0.85,18,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,ICE_CREAM,0.18502285230368676,Low,MONITOR,19,1,16.19,2,0.871,17,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,DETERGENT_1KG,0.18465791028187434,Low,MONITOR,16,0,9.48,4,0.782,25,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,ICE_CREAM,0.1814021952719491,Low,MONITOR,19,5,20.8,2,0.972,23,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BANANA_1KG,0.17975040364102116,Low,MONITOR,42,7,37.64,1,0.891,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,EGGS_12,0.17959472742832355,Low,MONITOR,27,2,22.26,2,0.918,22,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,EGGS_12,0.17823373267499537,Low,MONITOR,29,0,22.22,2,0.934,22,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,MILK_1L,0.17752277660832663,Low,MONITOR,52,3,49.48,1,0.961,7,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,RICE_5KG,0.17167199160308516,Low,MONITOR,14,2,11.56,5,0.869,45,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,EGGS_12,0.17031109357972785,Low,MONITOR,33,4,32.04,2,0.775,36,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,ICE_CREAM,0.16921225080987315,Low,MONITOR,39,2,35.49,2,0.972,39,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Dadar,ICE_CREAM,0.168011796483114,Low,MONITOR,18,7,23.41,2,0.813,27,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,MILK_1L,0.16692359916407518,Low,MONITOR,57,4,48.87,1,0.982,2,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,ICE_CREAM,0.16586054305657627,Low,MONITOR,32,5,22.26,2,0.771,16,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Matunga,MILK_1L,0.16205375870726785,Low,MONITOR,42,14,31.89,1,0.787,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,ICE_CREAM,0.16168581222974326,Low,MONITOR,18,9,21.81,2,0.983,23,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,RICE_5KG,0.1613443465678515,Low,MONITOR,12,2,9.4,5,0.783,36,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,DETERGENT_1KG,0.15836961600435917,Low,MONITOR,15,1,9.6,4,0.934,26,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,ICE_CREAM,0.15716073742564765,Low,MONITOR,20,5,16.26,2,0.778,13,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,ICE_CREAM,0.15715450761187097,Low,MONITOR,16,9,17.85,2,0.927,16,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BANANA_1KG,0.15575531736858247,Low,MONITOR,36,5,38.49,1,0.983,7,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,RICE_5KG,0.15562406291680875,Low,MONITOR,13,2,8.85,5,0.763,33,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,DETERGENT_1KG,0.1550766565335933,Low,MONITOR,13,1,7.16,4,0.812,18,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,EGGS_12,0.15483296331867505,Low,MONITOR,28,3,22.85,2,0.763,21,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,DETERGENT_1KG,0.15146429830190047,Low,MONITOR,18,3,13.58,4,0.753,38,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Matunga,ICE_CREAM,0.15066359129777504,Low,MONITOR,20,5,21.09,2,0.901,23,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,EGGS_12,0.15025556294812037,Low,MONITOR,28,9,30.78,2,0.861,33,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,DETERGENT_1KG,0.15012551818723097,Low,MONITOR,18,3,12.76,4,0.856,35,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,0.14936854188549414,Low,MONITOR,37,10,35.54,2,0.79,35,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,DETERGENT_1KG,0.1489832968917862,Low,MONITOR,15,7,14.31,4,0.873,40,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Matunga,BREAD,0.14871014282750958,Low,MONITOR,41,9,43.59,1,0.88,5,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,DETERGENT_1KG,0.14867570812658798,Low,MONITOR,14,4,13.21,4,0.763,38,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,0.14839316747557751,Low,MONITOR,38,9,36.99,2,0.8,37,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BANANA_1KG,0.14509904515731076,Low,MONITOR,31,11,29.86,1,0.908,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,MILK_1L,0.14290442735878411,Low,MONITOR,38,21,53.31,1,0.954,8,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,ICE_CREAM,0.14127152597471382,Low,MONITOR,25,9,29.6,2,0.773,33,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,EGGS_12,0.14108760280220545,Low,MONITOR,34,0,22.14,2,0.894,18,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,EGGS_12,0.13837980779526304,Low,MONITOR,28,6,21.74,2,0.867,17,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,ICE_CREAM,0.13617575437516502,Low,MONITOR,19,6,17.04,2,0.846,15,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,EGGS_12,0.1347388607855682,Low,MONITOR,25,8,22.39,2,0.819,19,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,ICE_CREAM,0.1335285062822662,Low,MONITOR,21,5,22.51,2,0.974,25,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,0.13325601590963135,Low,MONITOR,40,6,35.5,1,0.766,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,ICE_CREAM,0.13088089082481255,Low,MONITOR,14,6,10.96,2,0.851,6,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,DETERGENT_1KG,0.13044813859993168,Low,MONITOR,16,1,10.54,4,0.896,29,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,RICE_5KG,0.12993178555664361,Low,MONITOR,10,2,8.55,5,0.969,33,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,MILK_1L,0.1273937926042861,Low,MONITOR,32,24,51.27,1,0.909,8,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,DETERGENT_1KG,0.12708049893369586,Low,MONITOR,15,5,13.1,4,0.972,37,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,0.12523158466464973,Low,MONITOR,39,3,33.18,1,0.776,1,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BREAD,0.12468507455613462,Low,MONITOR,29,14,34.62,1,0.912,1,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,0.12404680805635182,Low,MONITOR,32,14,34.55,1,0.787,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,DETERGENT_1KG,0.12316682424186406,Low,MONITOR,14,3,9.6,4,0.808,25,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,ICE_CREAM,0.12269009909094845,Low,MONITOR,20,2,13.88,2,0.858,10,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,0.12152285872315545,Low,MONITOR,38,2,35.31,2,0.875,39,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BREAD,0.12108307445770723,Low,MONITOR,47,7,44.0,1,0.947,2,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,RICE_5KG,0.11871968791858722,Low,MONITOR,17,0,9.88,5,0.845,36,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BANANA_1KG,0.11843563590731757,Low,MONITOR,38,5,30.77,1,0.894,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,RICE_5KG,0.11840618010722596,Low,MONITOR,12,2,6.99,5,0.94,24,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,ICE_CREAM,0.11672100478627305,Low,MONITOR,32,3,29.95,2,0.785,32,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,0.11342628065346479,Low,MONITOR,42,10,45.18,2,0.826,50,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BANANA_1KG,0.11338883156419033,Low,MONITOR,36,4,31.55,1,0.853,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,EGGS_12,0.11027398528664134,Low,MONITOR,23,9,27.13,2,0.855,29,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,EGGS_12,0.10946452165399036,Low,MONITOR,26,5,25.15,2,0.975,26,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,EGGS_12,0.10819950151101532,Low,MONITOR,31,0,23.17,2,0.791,22,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,0.10712001516169403,Low,MONITOR,38,7,34.58,2,0.792,34,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,EGGS_12,0.10637186898110645,Low,MONITOR,30,3,23.59,2,0.958,22,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,MILK_1L,0.10474369518896916,Low,MONITOR,58,6,41.88,1,0.885,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,ICE_CREAM,0.10396618292696963,Low,MONITOR,25,4,21.52,2,0.898,21,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,RICE_5KG,0.10323408573933893,Low,MONITOR,16,6,12.02,5,0.927,43,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Matunga,ICE_CREAM,0.10282989815397,Low,MONITOR,21,1,15.31,2,0.928,13,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,DETERGENT_1KG,0.10190752305202433,Low,MONITOR,17,3,13.79,4,0.77,39,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BANANA_1KG,0.09940524883697768,Low,MONITOR,38,6,29.33,1,0.794,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,0.09777062681165048,Low,MONITOR,32,9,30.53,2,0.791,29,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,ICE_CREAM,0.0976719733396299,Low,MONITOR,27,0,18.28,2,0.896,15,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,DETERGENT_1KG,0.09457670717231591,Low,MONITOR,15,2,9.96,4,0.968,26,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,EGGS_12,0.09237131648748215,Low,MONITOR,31,5,28.45,2,0.882,28,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,EGGS_12,0.09160815822304645,Low,MONITOR,29,7,31.94,2,0.891,35,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,EGGS_12,0.09069539484296091,Low,MONITOR,38,6,29.51,2,0.759,25,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,EGGS_12,0.09012922325011828,Low,MONITOR,30,5,26.27,2,0.785,25,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,DETERGENT_1KG,0.08927671064150718,Low,MONITOR,12,5,8.82,4,0.937,22,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,EGGS_12,0.08746156143860843,Low,MONITOR,28,8,32.23,2,0.924,36,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,ICE_CREAM,0.08723803866322347,Low,MONITOR,28,6,26.23,2,0.892,26,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,ICE_CREAM,0.08673534132383962,Low,MONITOR,27,4,25.0,2,0.96,25,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,RICE_5KG,0.08560097179154139,Low,MONITOR,11,2,7.25,5,0.836,26,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,EGGS_12,0.08422605608698099,Low,MONITOR,24,9,27.7,2,0.851,29,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,DETERGENT_1KG,0.08338223647737684,Low,MONITOR,17,8,17.87,4,0.844,51,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,ICE_CREAM,0.08213414891209773,Low,MONITOR,20,11,20.03,2,0.843,16,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,EGGS_12,0.081918122900432,Low,MONITOR,42,10,45.23,2,0.898,50,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,ICE_CREAM,0.08116525537910634,Low,MONITOR,29,7,25.65,2,0.792,23,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,ICE_CREAM,0.08054989396338796,Low,MONITOR,28,4,24.43,2,0.779,23,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,CHIPS_100G,0.0805348993999741,Low,MONITOR,36,8,33.35,2,0.926,32,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,EGGS_12,0.08045882056762534,Low,MONITOR,39,8,37.29,2,0.892,38,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Matunga,RICE_5KG,0.08032770811733493,Low,MONITOR,16,1,9.89,5,0.984,36,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,EGGS_12,0.07970727561015044,Low,MONITOR,31,6,32.06,2,0.783,35,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,DETERGENT_1KG,0.07789727346111001,Low,MONITOR,15,3,11.72,4,0.854,32,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,EGGS_12,0.07719453147068639,Low,MONITOR,26,6,23.07,2,0.92,21,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,EGGS_12,0.07689263672791087,Low,MONITOR,32,7,30.02,2,0.976,30,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,RICE_5KG,0.07623873911769885,Low,MONITOR,13,2,6.66,5,0.867,22,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BANANA_1KG,0.07616848845665612,Low,MONITOR,26,15,29.43,1,0.884,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,ICE_CREAM,0.07479831602837138,Low,MONITOR,26,2,17.06,2,0.787,12,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,DETERGENT_1KG,0.07443109155205258,Low,MONITOR,17,2,14.49,4,0.842,42,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BREAD,0.07408433377069351,Low,MONITOR,39,10,46.19,1,0.877,8,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,RICE_5KG,0.07385579822261056,Low,MONITOR,11,3,9.19,5,0.962,34,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,EGGS_12,0.07355092283676848,Low,MONITOR,32,8,34.25,2,0.789,37,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BANANA_1KG,0.07331763094096092,Low,MONITOR,38,0,32.98,1,0.763,2,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,DETERGENT_1KG,0.07320907907145535,Low,MONITOR,15,2,9.45,4,0.932,24,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,RICE_5KG,0.07295944196565053,Low,MONITOR,20,0,10.91,5,0.774,38,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Matunga,MILK_1L,0.07288427206912834,Low,MONITOR,43,16,48.21,1,0.808,2,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,MILK_1L,0.07227878496334973,Low,MONITOR,45,14,46.74,1,0.84,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BREAD,0.07189238360001249,Low,MONITOR,40,5,31.14,1,0.946,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,RICE_5KG,0.07140658297597972,Low,MONITOR,7,3,3.99,5,0.889,12,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BREAD,0.06905704584500055,Low,MONITOR,55,9,48.89,1,0.843,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,BREAD,0.06904287835763712,Low,MONITOR,47,22,62.27,1,0.758,9,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Dadar,DETERGENT_1KG,0.06620051739822132,Low,MONITOR,14,4,10.29,4,0.828,27,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,ICE_CREAM,0.06434132682496488,Low,MONITOR,25,6,15.32,2,0.752,6,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,EGGS_12,0.06378536619728054,Low,MONITOR,29,3,17.78,2,0.862,10,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,DETERGENT_1KG,0.06350304890188316,Low,MONITOR,15,3,6.62,4,0.962,13,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,ICE_CREAM,0.0629783739577484,Low,MONITOR,25,6,23.64,2,0.867,23,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,EGGS_12,0.06109647109087926,Low,MONITOR,30,7,24.62,2,0.908,20,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,CHIPS_100G,0.059736763275201415,Low,MONITOR,38,9,33.08,2,0.774,29,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,0.0596663901604337,Low,MONITOR,36,6,26.4,2,0.792,19,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,DETERGENT_1KG,0.05959944152857324,Low,MONITOR,17,1,9.33,4,0.978,23,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BREAD,0.05883371974155596,Low,MONITOR,45,1,29.46,1,0.875,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,ICE_CREAM,0.05849448002322986,Low,MONITOR,26,5,18.74,2,0.761,13,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,0.05745730022729669,Low,MONITOR,49,1,46.44,2,0.892,53,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,RICE_5KG,0.055902900479990275,Low,MONITOR,14,3,8.61,5,0.935,30,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,MILK_1L,0.05586923603694547,Low,MONITOR,59,6,61.55,1,0.834,11,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,ICE_CREAM,0.05379323392465032,Low,MONITOR,34,7,34.13,2,0.843,36,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Matunga,ICE_CREAM,0.05144949666487416,Low,MONITOR,31,6,23.95,2,0.841,18,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,DETERGENT_1KG,0.051214608327645524,Low,MONITOR,17,1,8.05,4,0.922,18,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,MILK_1L,0.0509109531843737,Low,MONITOR,54,14,52.41,1,0.821,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,0.050047412092945394,Low,MONITOR,36,9,34.87,1,0.825,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,DETERGENT_1KG,0.048896928695143824,Low,MONITOR,17,2,10.12,4,0.759,25,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,RICE_5KG,0.0472458897820169,Low,MONITOR,16,2,9.2,5,0.763,31,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,MILK_1L,0.046796659958573426,Low,MONITOR,48,12,44.81,1,0.875,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BANANA_1KG,0.04584129427866293,Low,MONITOR,32,9,19.42,1,0.955,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,CHIPS_100G,0.044489557147702176,Low,MONITOR,45,2,34.06,2,0.757,31,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BANANA_1KG,0.04418307793599116,Low,MONITOR,34,5,30.63,1,0.911,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BANANA_1KG,0.043814849880425805,Low,MONITOR,39,4,32.47,1,0.948,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,MILK_1L,0.04319392358639345,Low,MONITOR,52,16,55.21,1,0.9,2,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,DETERGENT_1KG,0.042703529539036396,Low,MONITOR,14,5,9.7,4,0.783,23,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,EGGS_12,0.042576655250191844,Low,MONITOR,27,18,32.28,2,0.835,29,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,DETERGENT_1KG,0.04249001572317265,Low,MONITOR,22,2,12.63,4,0.938,31,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BANANA_1KG,0.042441227384124106,Low,MONITOR,43,12,43.48,1,0.765,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Dadar,CHIPS_100G,0.042069626552126455,Low,MONITOR,54,4,48.25,2,0.792,51,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,BREAD,0.041665619030841136,Low,MONITOR,62,1,57.46,1,0.927,8,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,EGGS_12,0.04126058283572412,Low,MONITOR,39,0,30.31,2,0.878,29,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,DETERGENT_1KG,0.04090289554394975,Low,MONITOR,18,1,9.51,4,0.911,23,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BREAD,0.04087026947783034,Low,MONITOR,51,3,37.28,1,0.796,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,EGGS_12,0.04035743765293965,Low,MONITOR,35,4,26.29,2,0.823,21,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,0.040266793620216776,Low,MONITOR,34,17,30.56,2,0.882,21,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,ICE_CREAM,0.04010693743132094,Low,MONITOR,16,9,13.98,2,0.964,7,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,RICE_5KG,0.03939996245655528,Low,MONITOR,12,2,6.31,5,0.98,20,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,DETERGENT_1KG,0.03878880749329985,Low,MONITOR,18,2,11.63,4,0.839,30,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,DETERGENT_1KG,0.03868328413772423,Low,MONITOR,18,1,8.05,4,0.82,17,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BREAD,0.038565270455327524,Low,MONITOR,46,19,62.3,1,0.834,12,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,BREAD,0.03856232025986305,Low,MONITOR,60,0,54.13,1,0.775,7,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,RICE_5KG,0.038432894217263334,Low,MONITOR,12,2,5.06,5,0.934,15,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,CHIPS_100G,0.03795911597103931,Low,MONITOR,41,17,57.68,2,0.779,70,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Matunga,DETERGENT_1KG,0.03696944953808964,Low,MONITOR,22,2,10.78,4,0.855,24,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Dadar,DETERGENT_1KG,0.03680893150562268,Low,MONITOR,19,1,11.48,4,0.76,29,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BREAD,0.036644075021459804,Low,MONITOR,46,9,38.37,1,0.752,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,0.03645353534521287,Low,MONITOR,34,12,33.06,1,0.828,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,RICE_5KG,0.03643361179589753,Low,MONITOR,17,2,9.42,5,0.934,32,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,EGGS_12,0.0363671808525347,Low,MONITOR,35,0,21.87,2,0.852,15,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,CHIPS_100G,0.036144156567790485,Low,MONITOR,41,6,25.78,2,0.753,14,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,CHIPS_100G,0.03588266505040403,Low,MONITOR,55,0,33.15,2,0.821,23,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,CHIPS_100G,0.035083436002443326,Low,MONITOR,42,10,34.17,2,0.905,27,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,RICE_5KG,0.03496321396284542,Low,MONITOR,17,0,6.39,5,0.817,18,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BREAD,0.03366011817390489,Low,MONITOR,47,16,54.49,1,0.931,5,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,EGGS_12,0.03224029666537094,Low,MONITOR,40,0,33.16,2,0.852,34,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BANANA_1KG,0.03203244555853971,Low,MONITOR,35,19,45.73,1,0.981,3,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,EGGS_12,0.0317861328879475,Low,MONITOR,33,5,27.76,2,0.938,25,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BANANA_1KG,0.03173286789051522,Low,MONITOR,33,15,29.21,1,0.92,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,0.03137070808040776,Low,MONITOR,47,5,46.34,2,0.915,51,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,EGGS_12,0.03133660080223421,Low,MONITOR,34,2,25.54,2,0.759,22,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,RICE_5KG,0.031185791010401004,Low,MONITOR,14,3,7.38,5,0.776,23,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,0.031179168416964782,Low,MONITOR,37,23,57.59,2,0.799,68,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Matunga,EGGS_12,0.03065881212181706,Low,MONITOR,31,9,27.28,2,0.794,22,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,RICE_5KG,0.02978237362526725,Low,MONITOR,12,1,4.87,5,0.804,14,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,0.028716287880565374,Low,MONITOR,44,3,29.54,1,0.789,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,RICE_5KG,0.028355488322713403,Low,MONITOR,14,1,5.11,5,0.805,14,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BANANA_1KG,0.02830129932522399,Low,MONITOR,48,0,38.0,1,0.846,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,MILK_1L,0.028074139319591785,Low,MONITOR,68,0,59.24,1,0.81,6,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,0.027233683053685506,Low,MONITOR,41,6,36.05,1,0.868,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BANANA_1KG,0.027107452208788445,Low,MONITOR,42,3,29.38,1,0.839,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BANANA_1KG,0.02651436293023713,Low,MONITOR,35,13,33.34,1,0.945,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,EGGS_12,0.026465625726149664,Low,MONITOR,34,3,23.37,2,0.776,16,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BANANA_1KG,0.02634930827403183,Low,MONITOR,40,8,26.26,1,0.835,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,DETERGENT_1KG,0.02519095463184366,Low,MONITOR,23,4,13.77,4,0.937,33,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,MILK_1L,0.024057543368409023,Low,MONITOR,64,17,60.67,1,0.951,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,0.0239711703799527,Low,MONITOR,47,10,45.42,2,0.931,45,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Matunga,EGGS_12,0.02367578669203252,Low,MONITOR,23,13,21.65,2,0.806,14,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BREAD,0.023596719042842513,Low,MONITOR,34,23,42.41,1,0.9,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,EGGS_12,0.023213969446668554,Low,MONITOR,37,0,26.62,2,0.97,23,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,RICE_5KG,0.023069787076429163,Low,MONITOR,14,3,6.65,5,0.897,20,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,EGGS_12,0.022576349188960704,Low,MONITOR,31,10,35.62,2,0.848,38,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,CHIPS_100G,0.022324684373506327,Low,MONITOR,40,8,33.02,2,0.911,28,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BREAD,0.022286541761972485,Low,MONITOR,46,8,36.03,1,0.785,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BANANA_1KG,0.0222753640939242,Low,MONITOR,35,6,25.62,1,0.778,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,ICE_CREAM,0.022127089629278344,Low,MONITOR,33,8,26.08,2,0.785,19,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,RICE_5KG,0.02207679074901619,Low,MONITOR,11,3,5.11,5,0.933,14,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,RICE_5KG,0.021446764627938507,Low,MONITOR,11,2,4.75,5,0.988,13,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BANANA_1KG,0.021439356412094455,Low,MONITOR,39,2,26.9,1,0.858,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BANANA_1KG,0.021388477236829323,Low,MONITOR,35,14,38.43,1,0.89,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BREAD,0.021320248293144405,Low,MONITOR,42,17,55.46,1,0.93,9,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,DETERGENT_1KG,0.021144682489811956,Low,MONITOR,19,3,10.12,4,0.837,22,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BREAD,0.020675248590879367,Low,MONITOR,45,11,40.65,1,0.842,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,0.02027961157511201,Low,MONITOR,30,16,38.1,2,0.884,39,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,MILK_1L,0.01985568500936467,Low,MONITOR,58,10,34.92,1,0.781,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BREAD,0.019617856923443724,Low,MONITOR,44,10,38.83,1,0.88,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,EGGS_12,0.0195988505710882,Low,MONITOR,32,6,25.83,2,0.821,20,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,EGGS_12,0.019373149130834256,Low,MONITOR,38,6,20.5,2,0.863,5,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BREAD,0.019310919668182578,Low,MONITOR,43,12,34.34,1,0.758,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,CHIPS_100G,0.01916981574463463,Low,MONITOR,30,20,30.95,2,0.78,21,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,ICE_CREAM,0.01900067965115823,Low,MONITOR,23,4,15.33,2,0.834,8,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BANANA_1KG,0.01870881850466813,Low,MONITOR,36,14,41.09,1,0.938,1,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,EGGS_12,0.0183925103271287,Low,MONITOR,34,7,29.06,2,0.873,25,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,ICE_CREAM,0.01787664505717587,Low,MONITOR,22,9,17.6,2,0.962,10,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,CHIPS_100G,0.01779164423659199,Low,MONITOR,37,14,37.67,2,0.811,34,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BANANA_1KG,0.017681004151007974,Low,MONITOR,50,0,40.81,1,0.932,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,ICE_CREAM,0.01720857920463947,Low,MONITOR,32,5,24.14,2,0.792,18,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BANANA_1KG,0.017151789426608263,Low,MONITOR,39,7,27.18,1,0.893,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,EGGS_12,0.017145253630184126,Low,MONITOR,26,12,22.28,2,0.785,13,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BREAD,0.01709966845625107,Low,MONITOR,61,5,41.54,1,0.961,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,0.017052177845458386,Low,MONITOR,41,4,20.78,2,0.932,5,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,DETERGENT_1KG,0.016914705105649734,Low,MONITOR,23,5,16.59,4,0.894,43,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,EGGS_12,0.016771928977026077,Low,MONITOR,34,8,27.03,2,0.797,20,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,ICE_CREAM,0.016318977511505593,Low,MONITOR,31,1,20.49,2,0.974,14,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BANANA_1KG,0.0160729108693316,Low,MONITOR,50,9,41.3,1,0.755,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,EGGS_12,0.015927364146389456,Low,MONITOR,34,4,20.81,2,0.812,10,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,RICE_5KG,0.01589676998470612,Low,MONITOR,27,2,16.1,5,0.937,56,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Dadar,CHIPS_100G,0.015783700146567083,Low,MONITOR,36,13,31.89,2,0.914,24,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,EGGS_12,0.01558465469500331,Low,MONITOR,34,4,15.04,2,0.775,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,RICE_5KG,0.015389592123344079,Low,MONITOR,12,4,4.62,5,0.865,11,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,CHIPS_100G,0.015358529543412405,Low,MONITOR,43,7,34.93,2,0.764,29,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,EGGS_12,0.015201461996565324,Low,MONITOR,37,5,33.97,2,0.955,33,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,CHIPS_100G,0.015014078640661926,Low,MONITOR,37,14,32.39,2,0.911,23,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BANANA_1KG,0.014760782113654542,Low,MONITOR,48,3,41.4,1,0.772,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,ICE_CREAM,0.014358848705725282,Low,MONITOR,34,8,23.07,2,0.778,12,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Dadar,MILK_1L,0.01429811013772845,Low,MONITOR,58,13,36.88,1,0.834,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,0.014251383459773734,Low,MONITOR,47,12,45.21,2,0.886,43,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Dadar,MILK_1L,0.014097208633644024,Low,MONITOR,86,0,72.55,1,0.77,5,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,BREAD,0.013989613986987823,Low,MONITOR,51,12,48.05,1,0.931,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,0.013877679959908481,Low,MONITOR,30,19,40.11,1,0.864,1,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,EGGS_12,0.01386808871600798,Low,MONITOR,29,9,21.68,2,0.752,12,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,MILK_1L,0.013777487953755479,Low,MONITOR,48,23,59.97,1,0.918,3,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,CHIPS_100G,0.013709961183309948,Low,MONITOR,45,7,34.72,2,0.812,27,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BANANA_1KG,0.013687067724111284,Low,MONITOR,38,13,33.2,1,0.773,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BANANA_1KG,0.013125630932511205,Low,MONITOR,35,8,28.83,1,0.896,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,ICE_CREAM,0.01283127354857594,Low,MONITOR,34,5,26.05,2,0.771,20,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,CHIPS_100G,0.01233447769843801,Low,MONITOR,53,5,45.47,2,0.968,44,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,EGGS_12,0.012334173179610072,Low,MONITOR,37,3,27.71,2,0.758,22,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BREAD,0.01204219931602315,Low,MONITOR,40,12,34.82,1,0.871,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,EGGS_12,0.011825338192472744,Low,MONITOR,27,13,18.36,2,0.785,4,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,MILK_1L,0.011740611650338535,Low,MONITOR,79,1,55.71,1,0.788,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,MILK_1L,0.011626560177580673,Low,MONITOR,57,16,45.02,1,0.916,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,ICE_CREAM,0.011358659009823708,Low,MONITOR,29,6,22.6,2,0.839,16,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,CHIPS_100G,0.011334224436121086,Low,MONITOR,53,7,42.03,2,0.929,36,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,0.011299386449709984,Low,MONITOR,50,6,33.77,2,0.831,22,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BREAD,0.011137966455403093,Low,MONITOR,52,8,50.28,1,0.825,2,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,DETERGENT_1KG,0.011121858461035274,Low,MONITOR,19,5,12.27,4,0.956,29,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,EGGS_12,0.010867390301660123,Low,MONITOR,35,7,22.29,2,0.966,10,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,CHIPS_100G,0.010772521372630392,Low,MONITOR,48,3,33.62,2,0.941,26,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,CHIPS_100G,0.010431167392441884,Low,MONITOR,48,8,42.82,2,0.964,40,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,ICE_CREAM,0.010338286768473039,Low,MONITOR,36,7,25.98,2,0.762,16,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,0.010310540003081086,Low,MONITOR,44,9,37.91,2,0.837,32,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BREAD,0.010120845586162214,Low,MONITOR,42,21,51.03,1,0.98,1,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,MILK_1L,0.010032543907649415,Low,MONITOR,44,22,42.96,1,0.829,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,0.00974695694695437,Low,MONITOR,42,8,35.63,1,0.973,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BREAD,0.009602471268899182,Low,MONITOR,49,12,40.68,1,0.766,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,MILK_1L,0.009509033626722004,Low,MONITOR,72,1,51.47,1,0.791,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,CHIPS_100G,0.008985512222167496,Low,MONITOR,48,11,39.7,2,0.862,32,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BREAD,0.008837285421645942,Low,MONITOR,47,6,30.7,1,0.855,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,MILK_1L,0.008573652421955744,Low,MONITOR,62,23,55.73,1,0.918,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,EGGS_12,0.008547876960649388,Low,MONITOR,39,5,27.31,2,0.866,18,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,EGGS_12,0.008506415343285015,Low,MONITOR,38,6,27.91,2,0.878,19,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BANANA_1KG,0.008249281221992288,Low,MONITOR,42,7,31.65,1,0.847,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,ICE_CREAM,0.008040153656130413,Low,MONITOR,30,7,21.43,2,0.939,12,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,MILK_1L,0.008036645487252466,Low,MONITOR,63,8,44.74,1,0.9,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,MILK_1L,0.007986008187104843,Low,MONITOR,71,17,58.35,1,0.926,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,CHIPS_100G,0.007514616741608497,Low,MONITOR,45,9,36.38,2,0.821,28,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BANANA_1KG,0.007488649561901614,Low,MONITOR,48,4,25.26,1,0.84,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BREAD,0.007448489185057809,Low,MONITOR,43,26,57.28,1,0.85,2,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,CHIPS_100G,0.007185861901933058,Low,MONITOR,40,13,30.3,2,0.864,17,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,0.007172634223828247,Low,MONITOR,43,8,28.52,1,0.759,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,ICE_CREAM,0.0071267178009381815,Low,MONITOR,36,4,26.76,2,0.82,20,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,EGGS_12,0.006873352624216493,Low,MONITOR,36,7,26.81,2,0.918,18,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,0.0068382433074424594,Low,MONITOR,49,13,50.01,2,0.788,50,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BANANA_1KG,0.00660548590710494,Low,MONITOR,43,10,31.11,1,0.853,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,DETERGENT_1KG,0.006469122410723185,Low,MONITOR,22,3,9.81,4,0.751,18,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BREAD,0.006456613182078089,Low,MONITOR,48,12,42.55,1,0.96,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,EGGS_12,0.006389181490012051,Low,MONITOR,29,14,28.3,2,0.97,21,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,EGGS_12,0.006386474840341526,Low,MONITOR,40,8,23.6,2,0.918,8,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,ICE_CREAM,0.006288001316237223,Low,MONITOR,33,5,20.29,2,0.832,9,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BANANA_1KG,0.00613514737858712,Low,MONITOR,43,6,26.7,1,0.966,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,ICE_CREAM,0.006132095116306496,Low,MONITOR,43,0,30.28,2,0.95,25,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,ICE_CREAM,0.0061219579321235874,Low,MONITOR,38,2,22.73,2,0.827,12,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,MILK_1L,0.006059524983065892,Low,MONITOR,60,14,44.75,1,0.882,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,0.0059193904093808895,Low,MONITOR,37,12,28.99,2,0.979,17,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BANANA_1KG,0.0055362496165155305,Low,MONITOR,49,12,48.4,1,0.81,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,0.005418733544418609,Low,MONITOR,43,15,38.99,2,0.814,30,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,ICE_CREAM,0.005390452421123789,Low,MONITOR,30,10,20.52,2,0.771,8,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BREAD,0.005266941822743837,Low,MONITOR,42,13,42.62,1,0.826,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,EGGS_12,0.005080857826923385,Low,MONITOR,32,13,23.13,2,0.833,9,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BANANA_1KG,0.004656226257965898,Low,MONITOR,47,7,35.01,1,0.958,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BREAD,0.004641865186969163,Low,MONITOR,58,12,54.07,1,0.972,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BREAD,0.0045715745479904734,Low,MONITOR,47,8,37.53,1,0.968,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,ICE_CREAM,0.0045629867059931994,Low,MONITOR,34,4,18.79,2,0.982,6,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,MILK_1L,0.004460899367780973,Low,MONITOR,43,25,56.46,1,0.876,1,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,CHIPS_100G,0.004417030036502913,Low,MONITOR,36,18,36.05,2,0.886,28,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BREAD,0.004412064445680383,Low,MONITOR,53,10,40.86,1,0.925,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BREAD,0.004383667370100576,Low,MONITOR,42,13,37.55,1,0.975,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,ICE_CREAM,0.0041865658877599694,Low,MONITOR,41,1,26.33,2,0.76,17,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BANANA_1KG,0.0038407655101141305,Low,MONITOR,45,14,44.86,1,0.874,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,BREAD,0.003837124528211223,Low,MONITOR,52,8,37.12,1,0.791,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,0.0038348799658947798,Low,MONITOR,35,21,30.37,2,0.764,14,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,0.0037839402117603965,Low,MONITOR,42,10,31.19,2,0.804,19,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BANANA_1KG,0.003686083803013248,Low,MONITOR,39,12,31.65,1,0.977,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BANANA_1KG,0.0036516805637372093,Low,MONITOR,49,6,33.01,1,0.903,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,MILK_1L,0.003606481363737799,Low,MONITOR,74,0,45.35,1,0.892,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BREAD,0.0035995105391246,Low,MONITOR,60,12,60.97,1,0.771,2,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Matunga,BREAD,0.003549824506474379,Low,MONITOR,49,7,44.49,1,0.922,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,ICE_CREAM,0.0034853436279812457,Low,MONITOR,34,5,18.5,2,0.908,4,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BREAD,0.003446283599044451,Low,MONITOR,55,13,51.2,1,0.878,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BANANA_1KG,0.0033130874388970126,Low,MONITOR,49,14,38.74,1,0.782,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,CHIPS_100G,0.0032733423333629512,Low,MONITOR,48,14,44.84,2,0.941,39,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,MILK_1L,0.00327297628536357,Low,MONITOR,65,5,45.68,1,0.763,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,ICE_CREAM,0.0032423157833507124,Low,MONITOR,37,3,21.65,2,0.928,10,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,ICE_CREAM,0.0031089672925941015,Low,MONITOR,28,4,13.15,2,0.914,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,ICE_CREAM,0.003096084577816545,Low,MONITOR,37,9,28.07,2,0.973,18,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,EGGS_12,0.003092640450411235,Low,MONITOR,54,2,34.35,2,0.864,22,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Matunga,BANANA_1KG,0.0027377933321364213,Low,MONITOR,43,5,25.87,1,0.859,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,MILK_1L,0.0027301739503692735,Low,MONITOR,73,5,61.99,1,0.837,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,ICE_CREAM,0.0027167219576699525,Low,MONITOR,45,3,27.84,2,0.845,15,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Matunga,BREAD,0.002624040363113341,Low,MONITOR,52,17,50.63,1,0.842,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,BANANA_1KG,0.0026052262205701043,Low,MONITOR,56,0,26.36,1,0.769,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BREAD,0.0025274567408378897,Low,MONITOR,48,13,37.71,1,0.984,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BREAD,0.0024850357670956227,Low,MONITOR,46,17,45.63,1,0.987,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,MILK_1L,0.0024600058496185946,Low,MONITOR,55,15,35.32,1,0.974,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,MILK_1L,0.002429399447935374,Low,MONITOR,69,2,49.49,1,0.887,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BANANA_1KG,0.0024150866902662663,Low,MONITOR,45,12,41.23,1,0.96,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,EGGS_12,0.00233446904351174,Low,MONITOR,37,11,24.84,2,0.799,9,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BREAD,0.002324595346794808,Low,MONITOR,53,10,39.13,1,0.958,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,0.0022703669520327996,Low,MONITOR,51,7,33.95,2,0.845,19,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,MILK_1L,0.002250824767957632,Low,MONITOR,70,13,61.4,1,0.816,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BREAD,0.002232621009922037,Low,MONITOR,64,4,48.24,1,0.986,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,0.002222923815527826,Low,MONITOR,62,0,36.46,2,0.777,21,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,0.002220025626190102,Low,MONITOR,42,21,30.49,1,0.872,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,BANANA_1KG,0.0020376200092133675,Low,MONITOR,45,8,25.4,1,0.798,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,EGGS_12,0.0019584005877914695,Low,MONITOR,43,14,35.2,2,0.813,23,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,EGGS_12,0.001922214121943538,Low,MONITOR,51,11,35.7,2,0.804,20,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Dadar,BANANA_1KG,0.0019150812367739682,Low,MONITOR,40,16,44.77,1,0.809,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,0.0018849031592880876,Low,MONITOR,53,12,41.32,1,0.753,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Dadar,CHIPS_100G,0.0018710857317247973,Low,MONITOR,52,5,33.82,2,0.904,20,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,0.0018631766294113766,Low,MONITOR,51,5,32.31,1,0.853,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BREAD,0.0017217361787192041,Low,MONITOR,47,19,41.7,1,0.932,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,ICE_CREAM,0.0016924662031300227,Low,MONITOR,39,14,28.08,2,0.922,12,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,BREAD,0.0016883256599138767,Low,MONITOR,52,11,34.05,1,0.805,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,EGGS_12,0.001645812860059639,Low,MONITOR,35,12,22.9,2,0.877,6,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,EGGS_12,0.001602433455170688,Low,MONITOR,37,7,22.44,2,0.983,7,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,MILK_1L,0.001525999890286197,Low,MONITOR,68,12,46.0,1,0.953,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BANANA_1KG,0.001468801261444719,Low,MONITOR,44,14,36.87,1,0.976,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,ICE_CREAM,0.0014046434453903998,Low,MONITOR,36,13,26.19,2,0.795,11,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,BANANA_1KG,0.0013565484925511676,Low,MONITOR,48,10,29.92,1,0.88,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,EGGS_12,0.0013366374534237973,Low,MONITOR,41,9,31.64,2,0.948,21,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BREAD,0.0013226872655937353,Low,MONITOR,61,5,38.23,1,0.857,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,0.001199504315229599,Low,MONITOR,51,2,19.32,2,0.851,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BREAD,0.001145323662690173,Low,MONITOR,59,8,51.59,1,0.897,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,CHIPS_100G,0.0011422901373083297,Low,MONITOR,53,7,36.65,2,0.916,23,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,RICE_5KG,0.0010839560936270589,Low,MONITOR,17,1,4.27,5,0.839,6,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,MILK_1L,0.0010439047288815302,Low,MONITOR,66,14,52.57,1,0.762,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,ICE_CREAM,0.0010360250420673794,Low,MONITOR,39,9,21.38,2,0.755,2,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BREAD,0.0009989474649059824,Low,MONITOR,57,10,36.66,1,0.803,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,EGGS_12,0.0009761750000467375,Low,MONITOR,39,15,29.87,2,0.838,14,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BANANA_1KG,0.0009638338919324195,Low,MONITOR,45,14,28.64,1,0.841,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,ICE_CREAM,0.0009596811217671608,Low,MONITOR,35,4,15.72,2,0.97,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,DETERGENT_1KG,0.0009458967187710444,Low,MONITOR,27,2,10.89,4,0.978,18,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,ICE_CREAM,0.0009305370639180677,Low,MONITOR,38,4,21.54,2,0.921,7,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BREAD,0.0009294006208836458,Low,MONITOR,55,6,38.83,1,0.852,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,CHIPS_100G,0.0009257167809032359,Low,MONITOR,56,3,37.77,2,0.913,26,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,ICE_CREAM,0.0009245426138497261,Low,MONITOR,38,8,23.81,2,0.836,8,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,MILK_1L,0.0009226696881213194,Low,MONITOR,84,17,89.68,1,0.822,9,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,BREAD,0.0008931452358425129,Low,MONITOR,77,0,53.54,1,0.781,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BREAD,0.0008678891786130088,Low,MONITOR,54,13,46.35,1,0.805,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,EGGS_12,0.000837873339884623,Low,MONITOR,36,7,14.64,2,0.953,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BREAD,0.0008022119743235739,Low,MONITOR,54,11,36.07,1,0.95,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,MILK_1L,0.0008020459277206816,Low,MONITOR,70,13,51.32,1,0.774,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,0.0007749460883500365,Low,MONITOR,57,7,30.6,2,0.963,8,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,0.0007613023732068507,Low,MONITOR,70,0,46.07,2,0.808,34,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,EGGS_12,0.0007123676403788602,Low,MONITOR,34,15,31.2,2,0.837,20,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,MILK_1L,0.0006966997401217534,Low,MONITOR,68,15,61.05,1,0.768,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BREAD,0.0006963653912377962,Low,MONITOR,74,3,64.99,1,0.787,1,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,MILK_1L,0.0006899710225715664,Low,MONITOR,54,28,62.46,1,0.785,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,ICE_CREAM,0.0006300824267744813,Low,MONITOR,40,10,23.25,2,0.762,4,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BREAD,0.0006271764331851808,Low,MONITOR,62,8,50.81,1,0.838,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,MILK_1L,0.0006073431671341786,Low,MONITOR,65,24,65.06,1,0.877,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,0.0005811595548350921,Low,MONITOR,64,0,42.82,1,0.884,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,MILK_1L,0.0005768535910016071,Low,MONITOR,71,22,76.75,1,0.817,1,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BANANA_1KG,0.0005705883725046284,Low,MONITOR,56,5,35.46,1,0.99,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,MILK_1L,0.0005497013434898647,Low,MONITOR,62,19,57.41,1,0.959,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,EGGS_12,0.0005488072728562831,Low,MONITOR,43,5,21.19,2,0.937,1,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BREAD,0.0005301235297991531,Low,MONITOR,69,9,45.87,1,0.83,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,0.0005295554510078951,Low,MONITOR,51,15,33.15,2,0.828,11,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,EGGS_12,0.0005222525464239015,Low,MONITOR,41,14,25.62,2,0.929,5,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,EGGS_12,0.0005201966285689925,Low,MONITOR,48,11,28.75,2,0.941,8,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Dadar,BREAD,0.0004864335460151944,Low,MONITOR,58,11,51.42,1,0.899,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,EGGS_12,0.0004802973157508641,Low,MONITOR,51,11,31.63,2,0.844,11,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,BREAD,0.00047414551287433586,Low,MONITOR,64,14,66.38,1,0.923,2,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,BREAD,0.00043035138010908954,Low,MONITOR,62,6,36.15,1,0.774,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BANANA_1KG,0.0004218171637325831,Low,MONITOR,46,15,26.76,1,0.976,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BANANA_1KG,0.00041740803467238684,Low,MONITOR,50,8,26.01,1,0.847,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,MILK_1L,0.0003777496487340278,Low,MONITOR,62,23,61.24,1,0.767,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BREAD,0.0003750053296106551,Low,MONITOR,46,16,29.74,1,0.981,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BREAD,0.00036785440682176956,Low,MONITOR,56,16,44.88,1,0.798,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,CHIPS_100G,0.0003635933456680303,Low,MONITOR,50,13,30.66,2,0.957,8,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BREAD,0.0003468436227321064,Low,MONITOR,62,14,36.13,1,0.795,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,BREAD,0.00034631524267507956,Low,MONITOR,76,11,60.37,1,0.889,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Matunga,CHIPS_100G,0.00034414209306999683,Low,MONITOR,42,17,29.24,2,0.923,8,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,0.0003299767963943778,Low,MONITOR,46,21,36.01,2,0.987,16,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BANANA_1KG,0.00032532133248720346,Low,MONITOR,54,17,32.52,1,0.873,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Dadar,CHIPS_100G,0.00030768957385913625,Low,MONITOR,50,12,28.07,2,0.809,4,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BREAD,0.0003068938053805961,Low,MONITOR,61,20,47.97,1,0.794,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Dadar,EGGS_12,0.00027101454138443135,Low,MONITOR,45,16,25.45,2,0.906,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,MILK_1L,0.0002709798384955619,Low,MONITOR,77,13,60.53,1,0.939,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,EGGS_12,0.00026245714347459306,Low,MONITOR,56,7,29.3,2,0.848,5,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,CHIPS_100G,0.0002463336372671461,Low,MONITOR,55,10,31.69,2,0.84,8,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,MILK_1L,0.00024404702962833606,Low,MONITOR,77,6,51.15,1,0.929,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,MILK_1L,0.0002256980710447906,Low,MONITOR,64,22,67.52,1,0.848,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BANANA_1KG,0.0002166470261960079,Low,MONITOR,49,12,33.38,1,0.754,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,ICE_CREAM,0.00021496831675159496,Low,MONITOR,37,9,14.38,2,0.978,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,MILK_1L,0.00020780253115606234,Low,MONITOR,83,8,67.68,1,0.848,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,CHIPS_100G,0.0001998664969791554,Low,MONITOR,59,7,31.87,2,0.79,7,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,CHIPS_100G,0.00018226910979200577,Low,MONITOR,61,10,44.94,2,0.843,29,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BANANA_1KG,0.00018150806070810855,Low,MONITOR,59,7,40.12,1,0.95,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,0.00017818219290741594,Low,MONITOR,54,14,38.23,1,0.924,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,CHIPS_100G,0.00017152607221240156,Low,MONITOR,57,14,36.92,2,0.815,13,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BANANA_1KG,0.00016852130573782024,Low,MONITOR,46,12,33.22,1,0.812,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,0.00016498312550211969,Low,MONITOR,58,3,23.23,2,0.754,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BREAD,0.0001558324673608939,Low,MONITOR,50,24,36.3,1,0.884,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,CHIPS_100G,0.0001557499735619594,Low,MONITOR,53,13,38.57,2,0.777,21,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,MILK_1L,0.00015082081347045744,Low,MONITOR,71,17,46.73,1,0.935,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BANANA_1KG,0.00014939033857861683,Low,MONITOR,73,6,46.52,1,0.765,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,MILK_1L,0.00014720831910477704,Low,MONITOR,68,20,63.97,1,0.817,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BREAD,0.00014538324563566615,Low,MONITOR,73,0,33.61,1,0.893,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BANANA_1KG,0.00011217947177217857,Low,MONITOR,65,13,41.04,1,0.958,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,MILK_1L,8.318551114682021e-05,Low,MONITOR,63,27,59.74,1,0.845,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BREAD,8.106641522856423e-05,Low,MONITOR,56,17,36.53,1,0.866,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,EGGS_12,7.536625230045303e-05,Low,MONITOR,52,4,27.35,2,0.87,5,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,7.335378588365907e-05,Low,MONITOR,57,8,33.39,2,0.879,10,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,MILK_1L,6.242053753902438e-05,Low,MONITOR,79,11,55.85,1,0.853,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,6.240373927503364e-05,Low,MONITOR,72,12,49.38,1,0.88,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,BANANA_1KG,5.8548320578291393e-05,Low,MONITOR,63,6,34.81,1,0.893,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,MILK_1L,5.2895131024276804e-05,Low,MONITOR,73,18,50.83,1,0.751,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BREAD,4.440685819696263e-05,Low,MONITOR,59,23,49.64,1,0.809,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BREAD,4.02762922089504e-05,Low,MONITOR,56,18,29.97,1,0.953,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BREAD,3.974403199147584e-05,Low,MONITOR,62,25,43.6,1,0.847,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BREAD,3.424411816737593e-05,Low,MONITOR,64,16,39.76,1,0.796,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,MILK_1L,3.3919751376488675e-05,Low,MONITOR,88,10,65.58,1,0.761,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BREAD,3.387860933203779e-05,Low,MONITOR,72,7,44.85,1,0.787,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,MILK_1L,3.360719518864297e-05,Low,MONITOR,63,26,54.08,1,0.898,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BREAD,3.1552680281789266e-05,Low,MONITOR,65,24,64.78,1,0.954,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,ICE_CREAM,2.9260604716701248e-05,Low,MONITOR,59,7,31.76,2,0.963,6,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Matunga,MILK_1L,2.5836135339316466e-05,Low,MONITOR,76,11,48.66,1,0.81,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,CHIPS_100G,2.361159596272558e-05,Low,MONITOR,63,8,27.34,2,0.754,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,1.8641558916731124e-05,Low,MONITOR,62,15,34.95,2,0.916,3,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,MILK_1L,1.7983720123502774e-05,Low,MONITOR,74,14,47.33,1,0.849,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,EGGS_12,1.7198320102371483e-05,Low,MONITOR,57,5,25.04,2,0.904,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BANANA_1KG,1.5706658495429315e-05,Low,MONITOR,64,21,57.36,1,0.975,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,EGGS_12,1.3496999328770665e-05,Low,MONITOR,79,4,46.62,2,0.8,22,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,MILK_1L,1.2809323213957523e-05,Low,MONITOR,81,16,42.38,1,0.785,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BREAD,1.176548783228556e-05,Low,MONITOR,76,18,55.26,1,0.89,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Dadar,BREAD,1.169764253869554e-05,Low,MONITOR,73,14,54.22,1,0.76,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,1.1545888477091976e-05,Low,MONITOR,61,16,35.97,1,0.93,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,MILK_1L,1.0570410752519663e-05,Low,MONITOR,79,9,31.06,1,0.758,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,1.0017841924974523e-05,Low,MONITOR,65,14,41.26,2,0.939,14,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BREAD,7.006674995463854e-06,Low,MONITOR,91,9,63.41,1,0.925,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Matunga,MILK_1L,6.945792490228195e-06,Low,MONITOR,60,30,40.44,1,0.976,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BREAD,6.580306505683529e-06,Low,MONITOR,80,9,53.48,1,0.794,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,6.1031369535317425e-06,Low,MONITOR,98,4,45.45,2,0.813,4,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,BREAD,5.877189935081544e-06,Low,MONITOR,78,22,74.93,1,0.933,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,MILK_1L,5.739060915967525e-06,Low,MONITOR,82,14,42.44,1,0.843,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BREAD,5.514366346540733e-06,Low,MONITOR,75,9,36.38,1,0.921,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,4.853238389258058e-06,Low,MONITOR,65,12,29.61,2,0.987,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,MILK_1L,4.714608548563312e-06,Low,MONITOR,79,17,46.12,1,0.904,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,CHIPS_100G,3.915372851355593e-06,Low,MONITOR,73,10,33.55,2,0.898,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,BREAD,2.836902461302975e-06,Low,MONITOR,91,6,49.2,1,0.81,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Dadar,BANANA_1KG,2.707412701169638e-06,Low,MONITOR,69,12,33.79,1,0.958,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,CHIPS_100G,2.556904482361386e-06,Low,MONITOR,73,11,34.59,2,0.847,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,CHIPS_100G,2.1829059172493835e-06,Low,MONITOR,71,20,33.96,2,0.867,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Dadar,EGGS_12,1.9553034003172424e-06,Low,MONITOR,64,5,24.93,2,0.758,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,MILK_1L,1.7723067958198906e-06,Low,MONITOR,88,8,56.15,1,0.887,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,CHIPS_100G,1.7499385097818195e-06,Low,MONITOR,76,25,45.01,2,0.793,4,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,MILK_1L,1.6959933877141288e-06,Low,MONITOR,93,21,80.49,1,0.763,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,MILK_1L,1.562673594631007e-06,Low,MONITOR,80,16,45.33,1,0.926,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,MILK_1L,1.4637196533453155e-06,Low,MONITOR,90,13,60.08,1,0.868,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,MILK_1L,1.0699893809268306e-06,Low,MONITOR,66,38,71.56,1,0.829,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,BANANA_1KG,9.647208683099672e-07,Low,MONITOR,71,9,31.03,1,0.905,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,MILK_1L,8.417219448744044e-07,Low,MONITOR,84,22,53.4,1,0.946,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,CHIPS_100G,7.89616191806406e-07,Low,MONITOR,93,3,51.42,2,0.926,19,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,MILK_1L,6.657637909142427e-07,Low,MONITOR,91,21,53.41,1,0.768,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BANANA_1KG,5.199675095564048e-07,Low,MONITOR,85,12,49.26,1,0.924,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,EGGS_12,4.1730365800352344e-07,Low,MONITOR,78,16,46.67,2,0.969,11,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,MILK_1L,3.892081489937412e-07,Low,MONITOR,116,4,70.85,1,0.98,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,MILK_1L,3.7179554701517235e-07,Low,MONITOR,93,12,39.98,1,0.874,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,MILK_1L,3.076669018415251e-07,Low,MONITOR,99,9,42.03,1,0.88,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,CHIPS_100G,2.5288656900836146e-07,Low,MONITOR,71,16,31.05,2,0.979,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Matunga,BREAD,2.3362054047111186e-07,Low,MONITOR,73,15,36.05,1,0.988,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,MILK_1L,1.931385939637534e-07,Low,MONITOR,88,42,81.22,1,0.914,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Dadar,MILK_1L,1.0639044226266769e-07,Low,MONITOR,89,23,54.15,1,0.893,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,MILK_1L,1.0442733753465778e-07,Low,MONITOR,105,25,90.53,1,0.983,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Wadala,MILK_1L,9.459019420708748e-08,Low,MONITOR,89,24,56.79,1,0.968,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,MILK_1L,6.509055479441859e-08,Low,MONITOR,91,31,59.07,1,0.791,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,CHIPS_100G,4.936217269946511e-08,Low,MONITOR,89,10,41.94,2,0.872,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Dadar,CHIPS_100G,1.2806318358890329e-08,Low,MONITOR,89,16,39.81,2,0.813,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Sion,MILK_1L,8.477461675018385e-09,Low,MONITOR,106,20,42.78,1,0.85,0,0,0.0,0.0,Normal monitoring,No supplier escalation,No active promotion
+Wadala,BREAD,6.693000129625654e-09,Low,MONITOR,102,23,51.92,1,0.907,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Dadar,BREAD,7.316691496904396e-14,Low,MONITOR,155,14,63.41,1,0.904,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
+Sion,MILK_1L,7.322620043669313e-15,Low,MONITOR,156,27,56.58,1,0.929,0,0,0.0,0.0,Normal monitoring,No supplier escalation,Continue promotion with routine monitoring
